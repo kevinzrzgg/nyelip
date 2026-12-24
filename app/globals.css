@@ -45,12 +45,14 @@ a { color: var(--accent-ink); }
 .ss-hero-head h1 { font-size: clamp(28px, 3.4vw, 44px); }
 .ss-tool { background: var(--surface); border-radius: var(--radius); padding: 32px 36px 36px; box-shadow: none; border: 0; }
 .ss-tool:focus-within { box-shadow: 0 0 0 3px var(--line); }
-.lookup-row { display: grid; grid-template-columns: 1fr auto; gap: 12px; align-items: end; }
+/* The lookup is the panel's one job, so its button takes a third of the row. */
+.lookup-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(200px, 34%); gap: 12px; align-items: end; }
 .lookup-field .ss-field-label { display: block; font-size: 15px; color: var(--muted); margin-bottom: 6px; }
 .ss-word { width: 100%; box-sizing: border-box; height: 52px; border-radius: var(--radius-sm); border: 1.5px solid #6f8a99; background: #183746; color: var(--text); font: inherit; font-size: 20px; padding: 0 16px; transition: border-color .3s ease-out; }
 .ss-word::placeholder { color: #9db3bf; }
 .ss-word:hover { border-color: #a7c0cd; }
 .ss-word:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(185, 227, 198, .25); }
+.lookup-row > button.ss-primary { width: 100%; height: 60px; font-size: 21px; }
 button.ss-primary { height: 52px; padding: 0 24px; border: 0; border-radius: var(--radius-sm); background: var(--accent); color: var(--on-accent); font: inherit; font-weight: 700; font-size: 17px; cursor: pointer; transition: filter .3s ease-out, transform .15s ease-out; }
 button.ss-primary:hover { filter: brightness(1.08); }
 button.ss-primary:active { transform: translateY(2px); filter: brightness(.92); }

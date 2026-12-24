@@ -5,6 +5,8 @@ import { kbbiSearch, lookup, type Lookup as Result } from "../../lib/entries";
 import { fill, type UiStrings as S } from "../../lib/ui-strings";
 
 const SAMPLES = ["nyelip", "menyelipkan", "terselip"];
+// Shown before the first lookup, so the page has a working result on load.
+const SHOWN = lookup(SAMPLES[0]);
 type State = "idle" | "working" | "success" | "error";
 
 export function WordLookup({ ui }: { ui: S }) {
@@ -81,6 +83,15 @@ export function WordLookup({ ui }: { ui: S }) {
         ))}
         <span className="credit" data-shipsite-example-credit>{ui.exampleCredit}</span>
       </p>
+      {state === "idle" && !result && SHOWN?.kind === "hit" ? (
+        <div className="result hit" data-tool-example-output="" role="group" aria-label={ui.resultLabel}>
+          <p className="src">{ui.exampleResult} “{SHOWN.entry.word}”</p>
+          <h3><mark>{SHOWN.entry.word}</mark></h3>
+          <p className="id">{SHOWN.entry.meaning}</p>
+          <p className="en">{ui.englishPrefix} {SHOWN.entry.english}</p>
+          <p className="src">{ui.sourcePrefix} {SHOWN.entry.source} · <a href={`#${SHOWN.entry.anchor}`}>{ui.readEntry}</a></p>
+        </div>
+      ) : null}
       {state === "error" ? (
         <p className="err" role="alert">{word.trim() ? ui.toolErrorTooLong : ui.toolErrorEmpty}</p>
       ) : null}

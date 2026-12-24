@@ -14,15 +14,13 @@ export default function ContactPage({ content, config }: { route: Route; content
         <PageHeading content={content} />
         <section className="ss-section ss-lines ss-band" id="write" aria-labelledby="write-title">
           <div className="ss-container">
-            <div className="ss-body" data-aside="">
+            <div className="ss-body">
               <div className="ss-flow">
                 <h2 id="write-title">{ui.contactTitle}</h2>
                 <ContactForm ui={ui} />
-              </div>
-              <aside className="ss-flow">
                 <h2>{ui.contactAsideTitle}</h2>
                 <p>{ui.contactAsideBody}</p>
-              </aside>
+              </div>
             </div>
           </div>
         </section>
