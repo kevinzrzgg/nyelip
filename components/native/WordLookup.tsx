@@ -27,7 +27,7 @@ export function WordLookup({ ui }: { ui: S }) {
     timer.current = setTimeout(() => {
       const found = lookup(value);
       setResult(found);
-      setState(found ? "success" : "error");
+      setState(found?.kind === "hit" ? "success" : "error");
     }, 300);
   };
 
