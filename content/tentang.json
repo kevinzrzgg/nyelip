@@ -1,0 +1,40 @@
+{
+  "title": "Tentang Kamus Nyelip: Sumber dan Metode | Nyelip",
+  "description": "How this dictionary explains nyelip and its word family: the sources behind every entry, the method used, and how a wrong sentence is reported.",
+  "h1": "Tentang kamus ini: sumber dan metode",
+  "heroText": "Nyelip is a small reference dictionary for nyelip and the root selip family: a search box on the home page and one entry for each word.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "sumber",
+      "title": "Sumber",
+      "body": "Every entry rests on two read sources. The Indonesian big dictionary ([KBBI](https://kbbi.kemdikbud.go.id)) supplies the entries for the root family, and the [Indonesian Wiktionary](https://id.wiktionary.org/wiki) serves as a usage reference. Nothing is copied verbatim from either.",
+      "items": [
+        {
+          "title": "The root family",
+          "body": "Start from the [nyelip entry](/#tool) and follow the root chain through [menyelip](/#word-family) and the rest of the family listed on the [home page](/)."
+        }
+      ]
+    },
+    {
+      "id": "metode",
+      "title": "Method",
+      "body": "Every definition is rewritten in this site's own words. KBBI entries are linked, not quoted, and no definition is published without a source that was actually read."
+    },
+    {
+      "id": "coverage",
+      "title": "What gets a page",
+      "body": "Only verified senses get a page. An unverified meaning is left out until a source is found, and a word the big dictionary does not list is marked as such on its entry."
+    },
+    {
+      "id": "labels",
+      "title": "Status labels",
+      "body": "Each entry marks the word as colloquial or formal, gives its English equivalent with the source of that equivalent, and shows a real example where one exists."
+    },
+    {
+      "id": "corrections",
+      "title": "Corrections",
+      "body": "If a sentence here is wrong, report it through the [contact page](/contact/): it is taken down and re-checked against the sources before anything replaces it. That promise is what this site is for — a clear answer you can trace."
+    }
+  ]
+}

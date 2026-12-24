@@ -6,7 +6,7 @@ import { usePathname } from "next/navigation";
 import { Brand, Footer, Header } from "@/components/Layout";
 import { uiStringsFor } from "@/lib/ui-strings";
 
-const INNER = ["/contact/", "/privacy/", "/terms/", "/cookies/"];
+const INNER = ["/tentang/", "/contact/", "/privacy/", "/terms/", "/cookies/"];
 
 export function SiteHeader({ config = siteConfig as SiteConfig, locales, currentLocale, currentPath }: { config?: SiteConfig; locales?: unknown[]; currentLocale?: string; currentPath?: string } = {}) {
   const ui = uiStringsFor(config.language || "en");
@@ -63,7 +63,7 @@ export function SiteFooter({ config = siteConfig as SiteConfig }: { config?: Sit
           <h2>{ui.footerPagesLabel}</h2>
           <ul>
             {pages.map((href) => (
-              <li key={href}><a href={href}>{href === "/contact/" ? ui.navContact : href === "/privacy/" ? ui.navPrivacy : href === "/terms/" ? ui.navTerms : ui.navCookies}</a></li>
+              <li key={href}><a href={href}>{href === "/contact/" ? ui.navContact : href === "/tentang/" ? "Tentang" : href === "/privacy/" ? ui.navPrivacy : href === "/terms/" ? ui.navTerms : ui.navCookies}</a></li>
             ))}
           </ul>
         </nav>
