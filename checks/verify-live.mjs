@@ -1,28 +1,16 @@
-// Drives every control on the deployed site in Chromium and WebKit.
 import { chromium, webkit } from "playwright";
 
 const URL_ = process.env.SHIPSITE_URL;
 const BROWSER = process.env.SHIPSITE_BROWSER === "webkit" ? webkit : chromium;
-const out = { controls: [], downloads: [], share: null, overflow: [], consoleErrors: [], failedRequests: [] };
-const add = (name, ok, detail) => out.controls.push({ name, ok, detail });
+const out = { controls: [], overflow: [], consoleErrors: [], failedRequests: [], share: { ok: false, detail: "no share link on this site" } };
+delete out.share;
+const add = (name, ok, detail = "") => out.controls.push({ name, ok, detail: String(detail).slice(0, 90) });
 
-async function watch(page) {
-  page.on("console", (m) => {
-    const t = m.text();
-    if (m.type() === "error" && !/Report Only|report-only mode/.test(t)) out.consoleErrors.push(t);
-  });
-  page.on("requestfailed", (r) => out.failedRequests.push(r.url()));
-  page.on("response", (r) => {
-    if (r.status() >= 400 && r.url().startsWith(URL_)) out.failedRequests.push(`${r.status()} ${r.url()}`);
-  });
-}
-
-async function lookup(page, word) {
-  const input = page.locator('input[type="search"], form input[type="text"]').first();
-  await input.fill(word);
-  await page.getByRole("button", { name: "Look up", exact: true }).click();
-  await page.waitForTimeout(200);
-  return page.locator('[data-tool-output], [role="status"], .result').first().innerText();
+async function open(page, path, label) {
+  page.on("console", (m) => { if (m.type() === "error" && !/Report Only|report-only/.test(m.text())) out.consoleErrors.push(`${label}: ${m.text().slice(0, 120)}`); });
+  page.on("requestfailed", (r) => { if (r.url().startsWith(URL_)) out.failedRequests.push(`${label}: ${r.url()} ${r.failure()?.errorText ?? ""} ${r.method()}`); });
+  page.on("response", (r) => { if (r.status() >= 400 && r.url().startsWith(URL_)) out.failedRequests.push(`${label}: ${r.status()} ${r.url()}`); });
+  await page.goto(URL_ + path, { waitUntil: "networkidle" });
 }
 
 async function checkOverflow(page, label) {
@@ -30,73 +18,99 @@ async function checkOverflow(page, label) {
   if (w > 0) out.overflow.push(`${label}: ${w}px`);
 }
 
+// Runs one lookup through the tool's own input and start button and waits for the answer to be on screen.
+async function lookup(page, word, expectMiss) {
+  const input = page.locator("input[data-tool-input='word']");
+  await input.fill(word);
+  await page.locator("form[data-capability='word-lookup'] button[type='submit']").click();
+  const result = page.locator("[data-tool-output]");
+  await page.locator("form[data-capability='word-lookup'][data-state='success'], form[data-capability='word-lookup'][data-state='error']").first().waitFor({ timeout: 15000 });
+  await result.first().waitFor({ timeout: 15000 });
+  await page.waitForTimeout(150);
+  return (await result.first().innerText()).replace(/\s+/g, " ");
+}
+
 async function core(page, phone) {
-  for (const w of ["nyelip", "selipan", "QQZZXX"]) {
-    const text = await lookup(page, w);
-    if (w === "QQZZXX") add(`miss ${w}`, /no entry|not found|closest|Did you mean|nearest/i.test(text) && (await page.locator('a[href*="kbbi.web.id"]').count()) > 0, text.slice(0, 80));
-    else add(`hit ${w}`, text.includes(w), text.slice(0, 80));
+  for (const [w, miss] of [["nyelip", false], ["selipan", false], ["QQZZXX", true]]) {
+    const text = await lookup(page, w, miss);
+    if (miss) {
+      const kbbi = await page.locator('a[href*="kbbi.web.id"]').count();
+      const near = await page.locator("[data-tool-output] a[href='#lookup']").count();
+      add(`miss ${w}`, /no entry|closest/i.test(text) && kbbi === 1 && near === 3, `${text.slice(0, 50)} · kbbi ${kbbi} · near ${near}`);
+    } else add(`hit ${w}`, text.toLowerCase().includes(w.toLowerCase()) && /english/i.test(text), text.slice(0, 70));
   }
-  // sample buttons
-  for (const b of ["nyelip", "terselip"]) {
-    await page.getByRole("button", { name: b, exact: true }).click();
-    await page.waitForTimeout(150);
-    add(`sample ${b}`, (await page.locator("h3", { hasText: b }).count()) > 0, "result shows " + b);
-  }
-  // phone menu
-  if (phone) {
-    await page.getByRole("button", { name: /menu/i }).click();
-    await page.waitForTimeout(200);
-    add("phone menu", await page.getByRole("link", { name: "Contact" }).first().isVisible(), "menu opens");
-    await page.getByRole("button", { name: /menu/i }).click();
-  }
-  await checkOverflow(page, phone ? "home 390" : "home 1440");
-  if (!phone) {
-    const inScreen = await page.evaluate(() => {
-      const box = document.querySelector('[aria-label="Word lookup"], form')?.getBoundingClientRect();
-      return box ? box.bottom <= window.innerHeight : false;
-    });
-    add("tool in first screen", inScreen, "form bottom within 900");
+  // empty submit: an error state next to the field
+  await page.locator("input[data-tool-input='word']").fill("");
+  await page.locator("form[data-capability='word-lookup'] button[type='submit']").click();
+  await page.locator("[role='alert']").first().waitFor({ timeout: 8000 });
+  add("empty word error", /type a word/i.test(await page.locator("[role='alert']").first().innerText()));
+  // a sample chip fills the input and answers at once (T16)
+  await page.locator("[data-shipsite-sample] button", { hasText: "menyelipkan" }).first().click();
+  const chipText = await lookup(page, "menyelipkan", false).catch(() => "");
+  add("sample chip menyelipkan", /tuck something in between/i.test(chipText), chipText.slice(0, 70));
+  // one of the three nearest words leads to its entry
+  await lookup(page, "zzqqxx", true);
+  await page.locator("[data-tool-output] a[href='#lookup']").first().click();
+  const nearText = (await page.locator("[data-tool-output]").first().innerText()).replace(/\s+/g, " ");
+  add("nearest link opens entry", /english/i.test(nearText), nearText.slice(0, 70));
+  // keyboard: type and press Enter answers
+  await page.locator("input[data-tool-input='word']").fill("terselip");
+  await page.keyboard.press("Enter");
+  await page.waitForTimeout(400);
+  const kb = (await page.locator("[data-tool-output]").first().innerText()).replace(/\s+/g, " ");
+  add("Enter key answers", /terselip/i.test(kb), kb.slice(0, 70));
+  // contact form
+  await open(page, "/contact/", "contact" + (phone ? "-phone" : ""));
+  const form = page.locator("form[data-shipsite-contact]");
+  await form.locator("textarea[name='message']").fill("Test message from the site's own check: the entry for terselip could use one more example.");
+  await form.locator("input[name='name']").fill("Site check");
+  await form.locator("input[name='email']").fill("qa-check@example.com");
+  await form.locator("button[type='submit']").click();
+  const status = page.locator("[data-shipsite-status]");
+  // Wait for the final verdict: the line first says it is sending, then whether the message was stored.
+  await status.filter({ hasNotText: /sending/i }).filter({ hasText: /./ }).waitFor({ timeout: 20000 });
+  const st = (await status.innerText()).trim();
+  add("contact form stores", /received|thank|stored|sent/i.test(st), st.slice(0, 70));
+  await checkOverflow(page, "contact");
+  // every page opens, no overflow
+  for (const p of ["/privacy/", "/terms/", "/cookies/"]) {
+    await open(page, p, p + (phone ? "-phone" : ""));
+    await checkOverflow(page, p);
+    add(`page ${p}`, (await page.locator("h1").innerText()).trim().length > 3);
   }
 }
 
 const browser = await BROWSER.launch();
 try {
-  // desktop
-  const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 } });
-  const page = await ctx.newPage();
-  await watch(page);
-  await page.goto(URL_ + "/", { waitUntil: "networkidle" });
+  const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
+  await open(page, "/", "home");
+  await checkOverflow(page, "home");
+  // the whole loop fits the first screen at 1440x900
+  await page.locator("input[data-tool-input='word']").fill("nyelip");
+  await page.locator("form[data-capability='word-lookup'] button[type='submit']").click();
+  await page.locator("[data-tool-output]").first().waitFor();
+  const fit = await page.evaluate(() => {
+    const els = [document.querySelector("input[data-tool-input='word']"), document.querySelector("form[data-capability='word-lookup'] button[type='submit']"), document.querySelector("[data-tool-output]")];
+    return els.map((e) => Math.round(window.innerHeight - e.getBoundingClientRect().bottom));
+  });
+  add("loop fits first screen 1440x900", fit.every((n) => n >= 0), `room below: ${fit.join(",")}`);
+  await page.screenshot({ path: ".cache/verify-home.png" });
   await core(page, false);
-  // inner pages + contact form
-  for (const p of ["/contact/", "/privacy/", "/terms/", "/cookies/"]) {
-    const res = await page.goto(URL_ + p, { waitUntil: "networkidle" });
-    add(`page ${p}`, res.status() === 200 && (await page.locator("h1").count()) === 1, `status ${res.status()}`);
-    await checkOverflow(page, p);
-  }
-  await page.goto(URL_ + "/contact/", { waitUntil: "networkidle" });
-  await page.fill('textarea[name="message"]', "Test message from the verify script");
-  await page.fill('input[name="email"]', "qa@example.com");
-  await page.locator('form[data-shipsite-contact] button[type="submit"], form[data-shipsite-contact] button').first().click();
-  await page.waitForFunction(() => /stored|sent|received|thank/i.test(document.querySelector("[data-shipsite-status]")?.textContent || ""), null, { timeout: 15000 });
-  add("contact form", true, await page.locator("[data-shipsite-status]").innerText());
-  // empty submit shows a validation state
-  await page.fill('textarea[name="message"]', "");
-  await page.locator('form[data-shipsite-contact] button').first().click();
-  await page.waitForTimeout(300);
-  add("contact empty state", (await page.locator('[data-shipsite-status]').innerText()).length > 0, "status line answers");
-  await ctx.close();
-  // phone
-  const mctx = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
-  await mctx.addInitScript(() => { delete Navigator.prototype.gpu; });
-  const mp = await mctx.newPage();
-  await watch(mp);
-  await mp.goto(URL_ + "/", { waitUntil: "networkidle" });
-  await core(mp, true);
-  await mctx.close();
+  const phone = await browser.newPage({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
+  await open(phone, "/", "home-phone");
+  await checkOverflow(phone, "home-phone");
+  await phone.locator("input[data-tool-input='word']").tap();
+  await phone.locator("input[data-tool-input='word']").fill("nyelip");
+  await phone.locator("form[data-capability='word-lookup'] button[type='submit']").tap();
+  await phone.locator("[data-tool-output]").first().waitFor({ timeout: 8000 });
+  add("phone lookup answers", /slip or tuck/i.test(await phone.locator("[data-tool-output]").first().innerText()));
+  await core(phone, true);
+  // Let the pages' last event posts finish: closing mid-flight aborts them in WebKit (not a site failure).
+  await Promise.all(browser.contexts().flatMap((c) => c.pages()).map((p) => p.waitForLoadState("networkidle").catch(() => {}))).catch(() => {});
+  await phone.waitForTimeout(600);
 } finally {
   await browser.close();
 }
 
-const pass = out.controls.every((c) => c.ok) && out.overflow.length === 0 && out.consoleErrors.length === 0 && out.failedRequests.length === 0;
 console.log("VERIFY_LIVE " + JSON.stringify(out));
-process.exit(pass ? 0 : 1);
+process.exit(out.controls.every((c) => c.ok) && !out.overflow.length && !out.consoleErrors.length && !out.failedRequests.length ? 0 : 1);

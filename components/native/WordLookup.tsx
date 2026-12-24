@@ -52,7 +52,7 @@ export function WordLookup({ ui }: { ui: S }) {
   const busy = state === "working";
 
   return (
-    <form className="lookup" onSubmit={onSubmit} data-state={state} data-error={state === "error" ? (word.trim() ? "not_found" : "empty") : undefined}>
+    <form className="lookup" onSubmit={onSubmit} data-capability="word-lookup" data-operation="lookup" data-state={state} data-error={state === "error" ? (word.trim() ? "not_found" : "empty") : undefined}>
       <div className="lookup-row">
         <div className="lookup-field">
           <label className="ss-field-label" htmlFor="word">{ui.wordLabel}</label>

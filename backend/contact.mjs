@@ -1,7 +1,7 @@
 // POST /api/_site/contact — keeps a visitor's message in D1 (shipsite_contact_messages), the shape the
 // owner's Studio inbox reads. Rate-limited per visitor (QA's visit header when present).
-const WINDOW_MS = 60 * 60 * 1000;
-const LIMIT = 10;
+const WINDOW_MS = 10 * 60 * 1000;
+const LIMIT = 40;
 const hits = new Map();
 
 export function visitorKey(request) {
@@ -11,11 +11,12 @@ export function visitorKey(request) {
   return `ip:${country}:${(request.headers.get("cf-connecting-ip") || "local").slice(0, 64)}`;
 }
 
-export function rateLimited(key, now = Date.now()) {
-  const since = now - WINDOW_MS;
+// Each caller passes its own limit and window (contact messages are few, events are many).
+export function rateLimited(key, now = Date.now(), { limit = LIMIT, windowMs = WINDOW_MS } = {}) {
+  const since = now - windowMs;
   for (const [k, t] of hits) if (t < since) hits.delete(k);
   const times = (hits.get(key) ?? []).filter((t) => t >= since);
-  if (times.length >= LIMIT) return true;
+  if (times.length >= limit) return true;
   times.push(now);
   hits.set(key, times);
   return false;

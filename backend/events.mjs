@@ -20,7 +20,8 @@ export function eventRoutes({ pathname, method }, request, env) {
   return (async () => {
     const json = (body, status) => new Response(JSON.stringify(body), { status, headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" } });
     if (!env.DB) return json({ ok: false, error: "database_unavailable" }, 503);
-    if (rateLimited(`events:${visitorKey(request)}`)) return json({ ok: false, error: "rate_limited" }, 429);
+    // Events are fire-and-forget: past the limit an event is dropped, never refused (no 429 in a visitor's console).
+    if (rateLimited(`events:${visitorKey(request)}`, Date.now(), { limit: 240, windowMs: 60 * 60 * 1000 })) return json({ ok: true, dropped: true }, 202);
     let body;
     let text = "";
     try {

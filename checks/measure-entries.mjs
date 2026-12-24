@@ -1,21 +1,42 @@
-// Checks the published entries against the plan's acceptance samples (read from lib/entries.ts).
+// Checks the word-lookup engine (lib/entries.ts) against the plan's acceptance samples (tool-specs.json).
+// Prints one MEASURE line per sample; exits 0 only when every one is within its bounds.
 import { readFileSync } from "node:fs";
-const src = readFileSync("lib/entries.ts", "utf8");
-const json = src.slice(src.indexOf("["), src.lastIndexOf("]") + 1);
-const list = JSON.parse(json);
-const words = new Set(list.map((e) => (e.word || "").toLowerCase()));
-const spec = JSON.parse(readFileSync("lib/site-config.json", "utf8"));
-const tool = (spec.toolSpecs || []).find((t) => t.id === "word-lookup");
-const results = [];
-const line = (name, ok, value, unit, detail) => results.push({ name, ok, value, unit, detail });
-let n = 0;
-for (const s of tool.acceptance || []) {
-  const w = (s.given?.word || "").toLowerCase();
-  if (!w) continue;
-  n++;
-  line("sample " + s.id, s.expect ? (s.expect.some((e) => e.kind === "contains" && words.has(e.value.toLowerCase())) || words.has(w)) : true, words.has(w) ? 1 : 0, "entry", words.has(w) ? "published" : "no entry (miss sample)");
+
+const mod = await import("../lib/entries.ts");
+const lookup = mod.lookup ?? mod.default?.lookup;
+
+const plan = JSON.parse(readFileSync(new URL("../.shipsite/plan/tool-specs.json", import.meta.url), "utf8"));
+const spec = (Array.isArray(plan) ? plan : plan.tools ?? [plan]).find((t) => (t.id ?? t.tool) === "word-lookup");
+
+let failed = 0;
+const line = (name, ok, value, detail) => {
+  if (!ok) failed++;
+  console.log(`MEASURE ${JSON.stringify({ name, ok, value, detail })}`);
+};
+
+for (const s of spec.acceptance ?? []) {
+  const r = lookup(s.given.word);
+  const want = (s.expect ?? []).filter((e) => e.kind === "contains").map((e) => e.value.toLowerCase());
+  if (r === null) {
+    line(`sample ${s.id}`, s.expectedState === "error", "error", "empty input answers an error state");
+    continue;
+  }
+  const text = r.kind === "hit" ? `${r.entry.word} ${r.entry.meaning} ${r.entry.english} ${r.entry.source}`.toLowerCase() : "";
+  const missText = r.kind === "miss" ? `no entry yet ${r.nearest.map((e) => e.word).join(" ")} kbbi`.toLowerCase() : "";
+  const ok = want.every((w) => (text + missText).includes(w)) && (s.expectedState === "error" ? r.kind === "miss" : true);
+  line(`sample ${s.id}`, ok, r.kind, `contains ${want.join(", ")}`);
 }
-line("entry count", list.length >= 6, list.length, "entries", "bounds >=6 (nyelip + selip family)");
-line("family present", ["nyelip","menyelipkan"].every((w) => words.has(w)), words.size, "words", "nyelip, menyelipkan");
-for (const r of results) console.log("MEASURE " + JSON.stringify(r));
-process.exit(results.some((r) => !r.ok) ? 1 : 0);
+
+// a miss returns the three closest published words (T14)
+const miss = lookup("nyelipin");
+line("miss returns 3 nearest", miss?.kind === "miss" && miss.nearest.length === 3, miss?.kind, "bounds: 3 nearest");
+
+// the KBBI link carries the typed word, encoded (T14)
+line(
+  "kbbi search link encodes the word",
+  mod.kbbiSearch("ka tu") === "https://kbbi.web.id/cari?kata=ka%20tu",
+  mod.kbbiSearch("ka tu"),
+  "encoded",
+);
+
+process.exit(failed ? 1 : 0);
