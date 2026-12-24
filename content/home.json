@@ -147,7 +147,7 @@
     {
       "id": "word-family",
       "title": "Kata dasar and its family",
-      "body": "Every form below is built on the root selip and has its own KBBI entry. The short word explained on this page belongs to the second row's verb.",
+      "body": "Every form below is built on the root selip and has its own KBBI entry. The short word explained on this page belongs to the second row's verb. Type any word in the first column into the box above to open its entry.",
       "table": {
         "caption": "The selip word family in the KBBI",
         "columns": [
@@ -233,7 +233,7 @@
     {
       "id": "closing",
       "title": "Look up your next word",
-      "body": "The box at the top of this page finds every entry the site has published and links to the KBBI for the rest."
+      "body": "The box at the top of this page finds every entry the site has published. When a word is missing it offers the three nearest entries and a KBBI search."
     }
   ],
   "faq": [
@@ -255,7 +255,7 @@
     },
     {
       "question": "What happens when the box finds nothing?",
-      "answer": "It says there is no entry yet and links to the KBBI search for that word. The check runs in your browser, so the word you typed is not sent anywhere. If a published entry looks wrong, [tell us the word and what you expected](/contact/)."
+      "answer": "It says there is no entry yet, shows the three nearest words from the site's index (each one opens its own entry) and links to the KBBI search for the word you typed. The check runs in your browser, so the word you typed is not sent anywhere. If a published entry looks wrong, [tell us the word and what you expected](/contact/)."
     }
   ],
   "schema": {
@@ -330,7 +330,7 @@
             "name": "What happens when the box finds nothing?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "It says there is no entry yet and links to the KBBI search for that word. The check runs in your browser, so the word you typed is not sent anywhere. If a published entry looks wrong, tell us the word and what you expected."
+              "text": "It says there is no entry yet, shows the three nearest words from the site's index (each one opens its own entry) and links to the KBBI search for the word you typed. The check runs in your browser, so the word you typed is not sent anywhere. If a published entry looks wrong, tell us the word and what you expected."
             }
           }
         ]

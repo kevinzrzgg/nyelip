@@ -104,7 +104,7 @@ export function WordLookup({ ui }: { ui: S }) {
             {ui.didYouMean} {miss.nearest.map((e, i) => (
               <span key={e.word}>
                 {i ? ` ${ui.or} ` : ""}
-                <a href="#lookup" onClick={(ev) => { ev.preventDefault(); sample(e.word); }}>{e.word}</a>
+                <a href="#tool" onClick={(ev) => { ev.preventDefault(); sample(e.word); }}>{e.word}</a>
               </span>
             ))}?{" "}
             <a href={kbbiSearch(miss.word)} target="_blank" rel="noopener noreferrer">{fill(ui.searchKbbi, { word: miss.word })}</a>
