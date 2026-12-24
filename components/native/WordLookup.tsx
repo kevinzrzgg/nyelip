@@ -92,7 +92,7 @@ export function WordLookup({ ui }: { ui: S }) {
           <p className="src">{ui.sourcePrefix} {SHOWN.entry.source} · <a href={`#${SHOWN.entry.anchor}`}>{ui.readEntry}</a></p>
         </div>
       ) : null}
-      {state === "error" ? (
+      {state === "error" && !result ? (
         <p className="err" role="alert">{word.trim() ? ui.toolErrorTooLong : ui.toolErrorEmpty}</p>
       ) : null}
       {busy ? (
