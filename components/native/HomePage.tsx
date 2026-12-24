@@ -1,6 +1,6 @@
 import type { PageContent, Route, SiteConfig } from "@/lib/content";
 import { HeroTool, ToolFrame } from "@/components/Layout";
-import { SiteHeaderBar, SiteFooter } from "@/components/site/SiteChrome";
+import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { PageClosing, PageFaq, PageSections } from "@/components/site/ContentViews";
 import { WordLookup } from "./WordLookup";
 import { uiStringsFor } from "@/lib/ui-strings";
@@ -9,7 +9,7 @@ export default function HomePage({ route, content, config }: { route: Route; con
   const ui = uiStringsFor(config.language || "en");
   return (
     <>
-      <SiteHeaderBar config={config} currentPath="/" />
+      <SiteHeader config={config} currentPath="/" />
       <main id="main" className="ny-home">
         <HeroTool id="tool-hero" title={content.h1} intro={content.heroText}>
           <ToolFrame id="tool" label={ui.toolLabel}>

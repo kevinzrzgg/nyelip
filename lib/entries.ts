@@ -28,8 +28,11 @@ export function lookup(raw: string): Lookup | null {
   if (!q) return null;
   const exact = ENTRIES.find((e) => e.word === q);
   if (exact) return { kind: "hit", entry: exact };
-  const starts = ENTRIES.filter((e) => e.word.startsWith(q) || (q.length >= 5 && q.startsWith(e.word)));
-  if (starts.length === 1) return { kind: "hit", entry: starts[0] };
+  const starts = ENTRIES.filter((e) => e.word.startsWith(q));
+  if (starts.length >= 1) return { kind: "hit", entry: starts.sort((a, b) => a.word.length - b.word.length)[0] };
+  // a typed form that carries a published word (menyelipin for menyelip) resolves when it is unambiguous
+  const inside = q.length >= 5 ? ENTRIES.filter((e) => q.startsWith(e.word)) : [];
+  if (inside.length === 1) return { kind: "hit", entry: inside[0] };
   const scored = ENTRIES.map((e) => ({ e, d: distance(q, e.word) })).sort((a, b) => a.d - b.d);
   return { kind: "miss", word: q, nearest: scored.slice(0, 3).map((s) => s.e) };
 }

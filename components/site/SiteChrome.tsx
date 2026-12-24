@@ -1,27 +1,29 @@
+"use client";
+
 import type { SiteConfig } from "@/lib/content";
+import siteConfig from "@/lib/site-config.json";
+import { usePathname } from "next/navigation";
 import { Brand, Footer, Header } from "@/components/Layout";
 import { uiStringsFor } from "@/lib/ui-strings";
 
-function navLinks(config: SiteConfig, currentPath: string, hrefs: string[]) {
-  const wanted = new Set(hrefs);
-  return config.nav
-    .filter((link) => wanted.has(link.href) && link.href !== "/")
+const INNER = ["/contact/", "/privacy/", "/terms/", "/cookies/"];
+
+export function SiteHeader({ config = siteConfig as SiteConfig, locales, currentLocale, currentPath }: { config?: SiteConfig; locales?: unknown[]; currentLocale?: string; currentPath?: string } = {}) {
+  const ui = uiStringsFor(config.language || "en");
+  const path = usePathname() || currentPath || "/";
+  const links = (config.nav ?? [])
+    .filter((link) => link.href !== "/")
     .map((link) => (
-      <a key={link.href} href={link.href} aria-current={currentPath === link.href ? "page" : undefined}>
+      <a key={link.href} href={link.href} aria-current={path === link.href ? "page" : undefined}>
         {link.label}
       </a>
     ));
-}
-
-/** The skip link and the header row: brand, the site's links, one menu on a phone. */
-export function SiteHeaderBar({ config, currentPath }: { config: SiteConfig; currentPath: string }) {
-  const ui = uiStringsFor(config.language || "en");
   return (
     <>
       <a className="ss-skip-link" href="#main">{ui.skipToContent}</a>
       <Header
         brand={<Brand name={config.brandName} logo={config.brandLogo || undefined} />}
-        links={navLinks(config, currentPath, ["/contact/"])}
+        links={links}
         menuLabel={ui.menuLabel}
       />
     </>
@@ -29,8 +31,11 @@ export function SiteHeaderBar({ config, currentPath }: { config: SiteConfig; cur
 }
 
 /** The footer: every inner page in its groups, then the small print. */
-export function SiteFooter({ config }: { config: SiteConfig }) {
+export function SiteFooter({ config = siteConfig as SiteConfig }: { config?: SiteConfig } = {}) {
   const ui = uiStringsFor(config.language || "en");
+  const groups = config.footerGroups ?? [];
+  const linked = new Set(groups.flatMap((group) => group.links.map((link) => link.href)));
+  const pages = INNER.filter((href) => !linked.has(href));
   return (
     <Footer
       smallprint={
@@ -43,7 +48,7 @@ export function SiteFooter({ config }: { config: SiteConfig }) {
         </>
       }
     >
-      {(config.footerGroups ?? []).map((group) => (
+      {groups.map((group) => (
         <nav key={group.title} className="ss-footer-group" aria-label={group.title}>
           <h2>{group.title}</h2>
           <ul>
@@ -53,6 +58,16 @@ export function SiteFooter({ config }: { config: SiteConfig }) {
           </ul>
         </nav>
       ))}
+      {pages.length ? (
+        <nav className="ss-footer-group" aria-label={ui.footerPagesLabel}>
+          <h2>{ui.footerPagesLabel}</h2>
+          <ul>
+            {pages.map((href) => (
+              <li key={href}><a href={href}>{href === "/contact/" ? ui.navContact : href === "/privacy/" ? ui.navPrivacy : href === "/terms/" ? ui.navTerms : ui.navCookies}</a></li>
+            ))}
+          </ul>
+        </nav>
+      ) : null}
     </Footer>
   );
 }

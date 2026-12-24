@@ -70,6 +70,7 @@ export function withMeasurementHosts(policy, extraHosts = []) {
 function loadCspManifest(env, requestUrl) {
   let cached = cspManifestCache.get(env.ASSETS);
   if (!cached) {
+    if (!env.ASSETS) return null;
     cached = env.ASSETS.fetch(new URL("/__shipsite/csp.json", requestUrl))
       .then(async (response) => {
         if (!response.ok) throw new Error(`status_${response.status}`);
@@ -197,6 +198,7 @@ async function retainedStyle(request, response, env, ctx) {
 }
 
 import { contactRoutes } from "./backend/contact.mjs";
+import { eventRoutes } from "./backend/events.mjs";
 
 export default {
   async fetch(request, env, ctx) {
@@ -205,9 +207,12 @@ export default {
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
     if (new URL(request.url).pathname.startsWith("/api/")) {
-      const handled = contactRoutes({ pathname: new URL(request.url).pathname, method: request.method }, request, env);
+      const route = { pathname: new URL(request.url).pathname, method: request.method };
+      const handled = contactRoutes(route, request, env) ?? eventRoutes(route, request, env);
       if (handled) return handled;
+      return new Response(JSON.stringify({ ok: false, error: "not_found" }), { status: 404, headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" } });
     }
+    if (!env.ASSETS) return new Response("assets_unavailable", { status: 503 });
     const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
