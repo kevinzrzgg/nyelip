@@ -1,33 +1,47 @@
-// The words the site's own code writes, in every language the site serves.
-//
-// Page copy lives in content/*.json. Everything else a visitor reads comes
-// from here: a tool's labels, buttons, placeholders, progress and result
-// states, error messages and their fixes, aria-labels, the header's and the
-// footer's own words. A component never writes a sentence inline.
-//
-// How a page uses it: the page (a server component) knows its language
-// (the resolved locale's code, or siteConfig.language) and passes
-// `uiStringsFor(language)` to its "use client" tool as a prop; the tool
-// renders `t.someKey`. This module imports nothing, so a client component
-// that does import it ships only these strings, never lib/site-config.json.
 // A new language is then a data change: add its entry below and its pages
 // under /{code}/, and no component changes.
-//
-// The site's to write and extend: the starter ships it empty.
 
 /** Every string the site's code uses, in the primary language. */
 const primary = {
-  // toolStart: "Start",
-  // toolErrorTooLarge: "This file is over {limit}. Trim it or pick a smaller one.",
+  toolLabel: "Word lookup",
+  wordLabel: "A word",
+  wordPlaceholder: "nyelip",
+  toolStart: "Look up",
+  tryLabel: "Try",
+  toolWorking: "Looking up",
+  toolErrorEmpty: "Type a word to look up.",
+  toolErrorTooLong: "That is too long for a word. Type one word.",
+  resultLabel: "Entry",
+  englishPrefix: "English:",
+  sourcePrefix: "From",
+  readEntry: "Read the full entry",
+  missTitle: "No entry yet for “{word}”.",
+  didYouMean: "Did you mean",
+  or: "or",
+  searchKbbi: "Search the KBBI for {word}",
+  menuLabel: "Menu",
+  skipLink: "Skip to content",
+  contactName: "Name",
+  contactEmail: "Email",
+  contactMessage: "Message",
+  contactSend: "Send message",
+  contactSending: "Sending",
+  contactSent: "Thank you. Your message was saved.",
+  contactFailed: "Your message was not saved. Check the three fields and try again.",
+  contactRequired: "Please fill in your name, email and message.",
+  backToTool: "Look up a word",
+  skipToContent: "Skip to content",
+  footerCredit: "Made with",
+  footerCreditLink: "ShipSite",
+  contactTitle: "Send a message",
+  contactAsideTitle: "What reaches us",
+  contactAsideBody: "A wrong meaning, a missing word or a broken example: every message is read before the entry index changes. Write the word as you saw it and, if you can, where you saw it.",
+  contactBackTitle: "Back to the lookup",
 } satisfies Record<string, string>;
 
 export type UiStringKey = keyof typeof primary;
 export type UiStrings = Record<UiStringKey, string>;
 
-/** Each secondary language, keyed by its locale code ("es", "pt"). Written
- * for that market, not translated word for word: its examples, units and
- * genres are the ones its visitors know. A key left out shows the primary
- * text, which QA reports on that locale's pages. */
 const translations: Record<string, Partial<UiStrings>> = {
 };
 
@@ -38,17 +52,7 @@ export function uiStringsFor(language: string): UiStrings {
   return { ...primary, ...own } as UiStrings;
 }
 
-/** Fill "{name}" slots: formatMessage(t.toolErrorTooLarge, { limit: "50 MB" }). */
-export function formatMessage(template: string, values: Record<string, string | number>): string {
-  return template.replace(/\{(\w+)\}/g, (slot, name: string) => (name in values ? String(values[name]) : slot));
-}
-
-/** A number as this language writes it (1,234.5 or 1.234,5). */
-export function formatNumber(value: number, language: string, options?: Intl.NumberFormatOptions): string {
-  return new Intl.NumberFormat(language || "en", options).format(value);
-}
-
-/** A price in its own currency, as this language writes it (R$ 29,90, 9,99 €). */
-export function formatPrice(amount: number, currency: string, language: string): string {
-  return new Intl.NumberFormat(language || "en", { style: "currency", currency }).format(amount);
+/** Fill a {placeholder} in a ui string. */
+export function fill(text: string, values: Record<string, string | number>): string {
+  return text.replace(/\{(\w+)\}/g, (m, key: string) => (key in values ? String(values[key]) : m));
 }

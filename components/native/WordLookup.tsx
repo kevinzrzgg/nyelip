@@ -1,0 +1,116 @@
+"use client";
+
+import { useRef, useState, type FormEvent, type KeyboardEvent } from "react";
+import { kbbiSearch, lookup, type Lookup as Result } from "../../lib/entries";
+import { fill, type UiStrings as S } from "../../lib/ui-strings";
+
+const SAMPLES = ["nyelip", "menyelipkan", "terselip"];
+type State = "idle" | "working" | "success" | "error";
+
+export function WordLookup({ ui }: { ui: S }) {
+  const [word, setWord] = useState("");
+  const [state, setState] = useState<State>("idle");
+  const [result, setResult] = useState<Result | null>(null);
+  const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const box = useRef<HTMLInputElement>(null);
+
+  const run = (value: string) => {
+    if (timer.current) clearTimeout(timer.current);
+    if (!value.trim() || value.trim().length > 40) {
+      setResult(null);
+      setState("error");
+      return;
+    }
+    setState("working");
+    setResult(null);
+    // A short press feedback (about 0.3 s) so the answer lands as its own moment.
+    timer.current = setTimeout(() => {
+      const found = lookup(value);
+      setResult(found);
+      setState(found ? "success" : "error");
+    }, 300);
+  };
+
+  const onSubmit = (e: FormEvent) => {
+    e.preventDefault();
+    run(word);
+  };
+  const onKey = (e: KeyboardEvent<HTMLInputElement>) => {
+    if (e.key === "Enter") {
+      e.preventDefault();
+      run(word);
+    }
+  };
+  const sample = (s: string) => {
+    setWord(s);
+    if (box.current) box.current.value = s;
+    run(s);
+  };
+
+  const hit = result?.kind === "hit" ? result.entry : null;
+  const miss = result?.kind === "miss" ? result : null;
+  const busy = state === "working";
+
+  return (
+    <form className="lookup" onSubmit={onSubmit} data-state={state} data-error={state === "error" ? (word.trim() ? "not_found" : "empty") : undefined}>
+      <div className="lookup-row">
+        <div className="lookup-field">
+          <label className="ss-field-label" htmlFor="word">{ui.wordLabel}</label>
+          <input
+            id="word"
+            ref={box}
+            className="ss-word"
+            type="text"
+            placeholder={ui.wordPlaceholder}
+            autoComplete="off"
+            spellCheck={false}
+            data-tool-input="word"
+            onChange={(e) => { setWord(e.target.value); if (state !== "idle") setState("idle"); setResult(null); }}
+            onKeyDown={onKey}
+            aria-controls="result"
+          />
+        </div>
+        <button className="ss-primary" type="submit" aria-controls="result" aria-busy={busy || undefined} disabled={busy}>
+          {ui.toolStart}
+        </button>
+      </div>
+      <p className="examples" data-shipsite-sample>
+        <span>{ui.tryLabel}</span>
+        {SAMPLES.map((s) => (
+          <button key={s} type="button" onClick={() => sample(s)} aria-disabled={busy || undefined}>{s}</button>
+        ))}
+      </p>
+      {state === "error" ? (
+        <p className="err" role="alert">{word.trim() ? ui.toolErrorTooLong : ui.toolErrorEmpty}</p>
+      ) : null}
+      {busy ? (
+        <div className="working-line" role="status">
+          <span>{ui.toolWorking}…</span>
+          <div className="bar" role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={50} />
+        </div>
+      ) : null}
+      {hit ? (
+        <div className="result hit" id="result" data-tool-output="" role="group" aria-label={ui.resultLabel} tabIndex={-1}>
+          <h3><mark>{hit.word}</mark></h3>
+          <p className="id">{hit.meaning}</p>
+          <p className="en">{ui.englishPrefix} {hit.english}</p>
+          <p className="src">{ui.sourcePrefix} {hit.source} · <a href={`#${hit.anchor}`}>{ui.readEntry}</a></p>
+        </div>
+      ) : null}
+      {miss ? (
+        <div className="result near" id="result" data-tool-output="" role="group" aria-label={ui.resultLabel} tabIndex={-1}>
+          <h3>{fill(ui.missTitle, { word: miss.word })}</h3>
+          <p>
+            {ui.didYouMean} {miss.nearest.map((e, i) => (
+              <span key={e.word}>
+                {i ? ` ${ui.or} ` : ""}
+                <a href="#lookup" onClick={(ev) => { ev.preventDefault(); sample(e.word); }}>{e.word}</a>
+              </span>
+            ))}?{" "}
+            <a href={kbbiSearch(miss.word)} target="_blank" rel="noopener noreferrer">{fill(ui.searchKbbi, { word: miss.word })}</a>
+          </p>
+        </div>
+      ) : null}
+    </form>
+  );
+}

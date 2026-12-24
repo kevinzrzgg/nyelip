@@ -38,6 +38,12 @@ enabled = true
 [env.preview.version_metadata]
 binding = "CF_VERSION_METADATA"
 
+[[env.preview.d1_databases]]
+binding = "DB"
+database_name = "nyelip-db-preview"
+database_id = "9e62eed9-4389-44ef-9f07-a3e98fcda3bf"
+migrations_dir = "migrations"
+
 [env.preview.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-27b100d0-865-nyelip.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "preview"
@@ -57,6 +63,12 @@ enabled = true
 
 [env.production.version_metadata]
 binding = "CF_VERSION_METADATA"
+
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "nyelip-db-production"
+database_id = "65a8c5aa-90fb-4660-aa41-471aa25b1bc2"
+migrations_dir = "migrations"
 
 [env.production.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-27b100d0-865-nyelip.shipsite-preview.dev"
