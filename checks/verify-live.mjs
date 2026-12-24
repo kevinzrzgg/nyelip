@@ -35,7 +35,7 @@ async function core(page, phone) {
     const text = await lookup(page, w, miss);
     if (miss) {
       const kbbi = await page.locator('a[href*="kbbi.web.id"]').count();
-      const near = await page.locator("[data-tool-output] a[href='#lookup']").count();
+      const near = await page.locator("[data-tool-output] a[href='#tool']").count();
       add(`miss ${w}`, /no entry|closest/i.test(text) && kbbi === 1 && near === 3, `${text.slice(0, 50)} · kbbi ${kbbi} · near ${near}`);
     } else add(`hit ${w}`, text.toLowerCase().includes(w.toLowerCase()) && /english/i.test(text), text.slice(0, 70));
   }
@@ -50,7 +50,7 @@ async function core(page, phone) {
   add("sample chip menyelipkan", /tuck something in between/i.test(chipText), chipText.slice(0, 70));
   // one of the three nearest words leads to its entry
   await lookup(page, "zzqqxx", true);
-  await page.locator("[data-tool-output] a[href='#lookup']").first().click();
+  await page.locator("[data-tool-output] a[href='#tool']").first().click();
   const nearText = (await page.locator("[data-tool-output]").first().innerText()).replace(/\s+/g, " ");
   add("nearest link opens entry", /english/i.test(nearText), nearText.slice(0, 70));
   // keyboard: type and press Enter answers

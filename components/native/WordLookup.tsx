@@ -77,8 +77,9 @@ export function WordLookup({ ui }: { ui: S }) {
       <p className="examples" data-shipsite-sample>
         <span>{ui.tryLabel}</span>
         {SAMPLES.map((s) => (
-          <button key={s} type="button" onClick={() => sample(s)} aria-disabled={busy || undefined}>{s}</button>
+          <button key={s} type="button" data-shipsite-example onClick={() => sample(s)} aria-disabled={busy || undefined}>{s}</button>
         ))}
+        <span className="credit" data-shipsite-example-credit>{ui.exampleCredit}</span>
       </p>
       {state === "error" ? (
         <p className="err" role="alert">{word.trim() ? ui.toolErrorTooLong : ui.toolErrorEmpty}</p>

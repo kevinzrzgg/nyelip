@@ -8,6 +8,7 @@ const primary = {
   wordPlaceholder: "nyelip",
   toolStart: "Look up",
   tryLabel: "Try",
+  exampleCredit: "Example words from the site's index",
   toolWorking: "Looking up",
   toolErrorEmpty: "Type a word to look up.",
   toolErrorTooLong: "That is too long for a word. Type one word.",
