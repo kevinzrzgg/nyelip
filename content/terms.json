@@ -1,0 +1,56 @@
+{
+  "title": "Terms of Use | Nyelip",
+  "description": "The terms for using Nyelip: what the explanations are, how you may reuse them, and that the site is independent.",
+  "h1": "Terms of Use",
+  "heroText": "By using Nyelip you agree to these terms. They cover the explanations published here, how they may be reused and who stands behind them.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "use",
+      "title": "Using the site",
+      "body": "The site is free and open to everyone.",
+      "items": [
+        {
+          "title": "Acceptable use",
+          "body": "Do not overload the site with automated requests, try to break it or present its content as your own dictionary."
+        }
+      ]
+    },
+    {
+      "id": "explanations",
+      "title": "The explanations",
+      "body": "Each entry summarises dictionary definitions and links the source it rests on. Definitions belong to the dictionaries named, and this site states facts in its own words.",
+      "items": [
+        {
+          "title": "No guarantee",
+          "body": "A summary can be incomplete or out of date. Check the linked source before relying on it in something formal. Report a mistake on the [contact page](/contact/)."
+        },
+        {
+          "title": "External links",
+          "body": "The site is not responsible for the content of pages it links to."
+        }
+      ]
+    },
+    {
+      "id": "liability",
+      "title": "Limit of liability",
+      "body": "The site is provided as it is, without warranties of any kind. To the extent the law allows, it is not liable for losses arising from its use."
+    },
+    {
+      "id": "ending",
+      "title": "Changes and ending",
+      "body": "Entries and these terms may change or the site may close at any time, without notice. The terms in force are those published on this page when you use the site."
+    },
+    {
+      "id": "independent",
+      "title": "An independent site",
+      "body": "Nyelip is an independent site run by its owner. It is not affiliated with, endorsed by or connected to the Badan Pengembangan dan Pembinaan Bahasa (publisher of the KBBI), Wikikamus or any other dictionary it names and links."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Terms of Use",
+    "url": "https://site.example/terms/"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "available": [
+    "/images/note-tucked-in-book.png",
+    "/images/vision-manifest.json",
+    "/images/entities/en-tuck-between.svg",
+    "/images/entities/en-slip-in.svg",
+    "/images/entities/en-dart-in.svg",
+    "/images/entities/en-wedge-in.svg",
+    "/images/entities/en-tucked-away.svg",
+    "/images/entities/kata-selip.svg",
+    "/images/entities/kata-menyelip.svg",
+    "/images/entities/kata-menyelipkan.svg",
+    "/images/entities/kata-terselip.svg",
+    "/images/entities/kata-selipan.svg"
+  ],
+  "missing": []
+}

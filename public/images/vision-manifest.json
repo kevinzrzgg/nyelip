@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-24T17:19:11.032Z",
+  "assets": {
+    "/images/note-tucked-in-book.png": {
+      "path": "/images/note-tucked-in-book.png",
+      "width": 975,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [
+        "#b3b7b5",
+        "#bbb5a8",
+        "#aba597",
+        "#b3ada1",
+        "#c3b8aa"
+      ],
+      "contentDescription": "A handwritten manuscript page reproduced on a book page, with Portuguese cursive script, dated 7-21, beside colored sticky tabs on a pale gray background.",
+      "subjectTags": [
+        "book",
+        "handwriting",
+        "manuscript",
+        "note",
+        "stationery",
+        "archive"
+      ],
+      "composition": "full-scene",
+      "textDensity": "heavy",
+      "qualityScore": 75,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media",
+        "decorative-texture"
+      ],
+      "usage": "reference-only",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-24T17:19:11.032Z",
+      "sourceEtag": "b5675d1ed0c418372e4427290301caed"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-24T17:19:11.032Z"
+  }
+}

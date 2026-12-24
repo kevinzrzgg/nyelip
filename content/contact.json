@@ -1,0 +1,58 @@
+{
+  "title": "Contact Nyelip | Report a word or a wrong entry",
+  "description": "Report a wrong entry, suggest a word or ask about your data on Nyelip. Send a message through the form on this page.",
+  "h1": "Contact Nyelip",
+  "heroText": "Write through the form on this page. Messages go to the person who runs this site, an independent dictionary of Indonesian words explained with their sources.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to write about",
+      "body": "One message per subject helps it get answered. Tell us which kind yours is and include the details listed for it.",
+      "items": [
+        {
+          "title": "A wrong entry",
+          "body": "Give the word, the part that looks wrong and the meaning you expected, with a source if you have one. Check the current explanation on the [home page](/) first."
+        },
+        {
+          "title": "A missing word",
+          "body": "Give the word and where you saw or heard it: a chat, a video, a caption. Only words we can check against a dictionary are added."
+        },
+        {
+          "title": "Reuse of the content",
+          "body": "Name the page and what you want to do with it. The conditions are on the [terms page](/terms/)."
+        }
+      ]
+    },
+    {
+      "id": "cannot-help",
+      "title": "What we cannot help with",
+      "body": "Some requests fall outside what this site does.",
+      "items": [
+        {
+          "title": "Translating a text",
+          "body": "This is an explanation of single words, not a translation service for sentences or documents."
+        },
+        {
+          "title": "Official dictionary matters",
+          "body": "Accounts, submissions and corrections on the KBBI belong to its own editors, not to this site."
+        },
+        {
+          "title": "Unverified meanings",
+          "body": "We do not add a sense that no dictionary or recorded use supports, whatever the request."
+        }
+      ]
+    },
+    {
+      "id": "your-data",
+      "title": "Messages and your data",
+      "body": "The form stores what you send so it can be read and answered. To have a message removed, ask here; the details are in the [privacy policy](/privacy/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Contact Nyelip",
+    "url": "https://site.example/contact/"
+  }
+}

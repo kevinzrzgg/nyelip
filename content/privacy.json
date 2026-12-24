@@ -1,0 +1,54 @@
+{
+  "title": "Privacy Policy | Nyelip",
+  "description": "What Nyelip does with the words you type, the messages you send and the anonymous counts it keeps.",
+  "h1": "Privacy Policy",
+  "heroText": "This policy explains what Nyelip does with the words you look up, the messages you send and the counts it keeps.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "lookup",
+      "title": "The lookup box",
+      "body": "What you type is checked against the published entries on the page itself. It is not sent to a server, stored or read by anyone.",
+      "items": [
+        {
+          "title": "What is processed",
+          "body": "The word you type, on your own device, to show the matching entry."
+        },
+        {
+          "title": "How long it is kept",
+          "body": "Only while the page is open. Nothing is saved after you leave."
+        }
+      ]
+    },
+    {
+      "id": "form",
+      "title": "The contact form",
+      "body": "A message you send through the [contact page](/contact/) is different: it has to reach the site's owner, so it is kept.",
+      "items": [
+        {
+          "title": "What is kept",
+          "body": "The name, email address and message you enter, plus the date it arrived."
+        },
+        {
+          "title": "Why",
+          "body": "Only to read and answer your message. It is not used for marketing and is not shared with anyone."
+        },
+        {
+          "title": "Removing it",
+          "body": "Ask through the contact form and the message is deleted."
+        }
+      ]
+    },
+    {
+      "id": "counts",
+      "title": "Anonymous counts",
+      "body": "The site counts page views and lookups in aggregate, without identifiers, device storage or third-party trackers. The counts cannot be traced back to a person. See the [cookie policy](/cookies/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Privacy Policy",
+    "url": "https://site.example/privacy/"
+  }
+}

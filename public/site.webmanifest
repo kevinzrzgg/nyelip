@@ -1,0 +1,16 @@
+{
+  "name": "Nyelip",
+  "short_name": "Nyelip",
+  "description": "Arti kata nyelip dalam bahasa Indonesia, contoh kalimat, kata dasarnya, dan bahasa Inggrisnya, lengkap dengan sumbernya.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#16303f",
+  "theme_color": "#16303f",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

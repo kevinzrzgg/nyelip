@@ -1,0 +1,46 @@
+{
+  "title": "Cookie Policy | Nyelip",
+  "description": "Which cookies Nyelip uses (none beyond what the page needs), why there is no consent banner, and how to clear them.",
+  "h1": "Cookie Policy",
+  "heroText": "This page lists every cookie Nyelip uses. There is no consent banner because the site sets nothing that tracks you.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-is-set",
+      "title": "What this site sets",
+      "body": "The site sets no advertising, analytics or tracking cookies. If the browser stores anything for these pages, it is only what the page needs to work, and the lookup box does not depend on it.",
+      "items": [
+        {
+          "title": "Categories in use",
+          "body": "Strictly necessary only. No functional, statistics, marketing or third-party cookies."
+        },
+        {
+          "title": "Anonymous counts",
+          "body": "Usage is counted without cookies or identifiers. Details are in the [privacy policy](/privacy/)."
+        }
+      ]
+    },
+    {
+      "id": "consent",
+      "title": "Consent and withdrawal",
+      "body": "Because nothing beyond what the page needs is set, no consent is asked. That holds for visitors everywhere, including where the law is stricter.",
+      "items": [
+        {
+          "title": "Withdrawing",
+          "body": "Clear this site's cookies in your browser settings at any time. Nothing else is needed and the lookup box keeps working."
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "title": "Questions",
+      "body": "Ask about this policy through the [contact page](/contact/). The legal basis for the rest of the site is on the [terms page](/terms/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Cookie Policy",
+    "url": "https://site.example/cookies/"
+  }
+}

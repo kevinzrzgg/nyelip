@@ -1,0 +1,692 @@
+{
+  "title": "Nyelip Artinya: Arti, Contoh Kalimat, dan Bahasa Inggrisnya",
+  "description": "Arti kata nyelip dalam bahasa Indonesia, contoh kalimat, kata dasarnya, dan bahasa Inggrisnya, lengkap dengan sumbernya.",
+  "brandName": "Nyelip",
+  "domain": "nyelip.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "Nyelip Artinya: Arti, Contoh Kalimat, dan Bahasa Inggrisnya",
+    "description": "Arti kata nyelip dalam bahasa Indonesia, contoh kalimat, kata dasarnya, dan bahasa Inggrisnya, lengkap dengan sumbernya.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "Nyelip",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:f56594ff7f5c764ba02b8188719043a726e89e21fd84491f9db7b39d7672435a",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-24"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Contact Nyelip | Report a word or a wrong entry",
+    "description": "Report a wrong entry, suggest a word or ask about your data on Nyelip. Send a message through the form on this page.",
+    "index": false,
+    "canonical": "/contact/",
+    "navLabel": "Contact Nyelip | Report a word or a wrong entry",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:96c18480756796d92d9d4e36491b0b1a535fc594e759d0837d37831bf70126cd",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-24"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Privacy Policy | Nyelip",
+    "description": "What Nyelip does with the words you type, the messages you send and the anonymous counts it keeps.",
+    "index": false,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy Policy | Nyelip",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:93e23fac0bcf6eaccac16f5459d1efa6131955776239b9d9928dbe6213e25e76",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-24"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "Terms of Use | Nyelip",
+    "description": "The terms for using Nyelip: what the explanations are, how you may reuse them, and that the site is independent.",
+    "index": false,
+    "canonical": "/terms/",
+    "navLabel": "Terms of Use | Nyelip",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:deae1263af6aed6b31bde65b4e7416f1f7e9f5e99ccb0c8cbc3ff9e7bf74f703",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-24"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "Cookie Policy | Nyelip",
+    "description": "Which cookies Nyelip uses (none beyond what the page needs), why there is no consent banner, and how to clear them.",
+    "index": false,
+    "canonical": "/cookies/",
+    "navLabel": "Cookie Policy | Nyelip",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:a42ccab611f4f7cf2822a900b758311caa69a1a629ef63372eb098b67ea1fc45",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-24"
+  }
+],
+  "nav": [
+  {
+    "label": "Nyelip",
+    "href": "/"
+  },
+  {
+    "label": "Contact Nyelip | Report",
+    "href": "/contact/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#16303f",
+  "surface": "#1e4152",
+  "text": "#e9f0f2",
+  "accent": "#b9e3c6",
+  "font": "system-ui, sans-serif"
+},
+  "visual": {
+  "layoutArchetype": "one wide workbench on the first screen, then a 7/5 two-colum",
+  "navigationModel": "brand left, one Contact link right; every other page in the",
+  "heroComposition": "one compact H1 line, nothing else above the tool",
+  "radiusFamily": "workbench and cards 16px, buttons and fields 10px",
+  "buttonGeometry": "52px tall flat fill, 10px corners, mint with dark ink label",
+  "surfaceTreatment": "panels one tone above the ground, flat, no border or shadow",
+  "backgroundTexture": "none: a flat ink field",
+  "dataDisplay": "tables with a Besley header; the row in play carries a mint",
+  "iconLanguage": "single-weight 2px line only where a control needs it",
+  "sectionSequence": [
+    "lookup-workbench",
+    "lede-and-actions",
+    "meanings-beside-the-english-table",
+    "examples-and-photograph-beside-the-word-family",
+    "closing-action",
+    "faq"
+  ],
+  "density": "comfortable",
+  "motion": "subtle",
+  "motionMotifs": [
+    "result card slides in from the left with its mint entering e",
+    "0.3s press and hover answers",
+    "anchor scrolls smooth to the box"
+  ],
+  "typeScale": 1.4,
+  "headingWeight": 500,
+  "headingCase": "none",
+  "contentMeasure": 82,
+  "maxWidth": 1200,
+  "colors": {
+    "background": "#16303f",
+    "surface": "#1e4152",
+    "text": "#e9f0f2",
+    "accent": "#b9e3c6",
+    "secondary": "#b9e3e2",
+    "gradient": {
+      "angle": 180,
+      "from": "#2a454f",
+      "to": "#476668"
+    },
+    "font": "'Atkinson Hyperlegible',system-ui,sans-serif",
+    "headingFont": "'Besley',Georgia,serif"
+  },
+  "variantDefaults": {
+    "hero": "one compact title line carrying the H1, nothing else",
+    "tool": "full-width workbench, input left, mint primary right, quiet",
+    "table": "ink header, row in play with a mint left edge",
+    "cards": "titled paragraphs on the surface tone, no icons"
+  },
+  "aestheticDirection": "ink well and slipped card: deep blue-ink field, thin serif t",
+  "customDialect": {
+    "space": {
+      "related": 1,
+      "group": 1.1,
+      "section": 1.2
+    },
+    "headingTracking": "-0.01em",
+    "displayFloorBoost": 1,
+    "textureOpacity": 0,
+    "motion": {
+      "duration": 0.4,
+      "distance": 0.5,
+      "ease": "ease-out"
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "What does nyelip mean?",
+    "lede": "Type a word and read its meaning, its English and the source it comes from."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "hero",
+        "variant": "one compact title line carrying the H1, nothing else",
+        "source": "opening"
+      },
+      {
+        "type": "tool",
+        "capability": "word-lookup"
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 7,
+            "children": [
+              {
+                "type": "cards",
+                "variant": "three sense cards on the surface tone, no icons, each headin",
+                "source": "meaning"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "span": 5,
+            "children": [
+              {
+                "type": "table",
+                "variant": "ink header, tabular text, current row marked with a mint lef",
+                "source": "english",
+                "mobilePresentation": "cards"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 7,
+            "children": [
+              {
+                "type": "cards",
+                "variant": "four example cards: Indonesian sentence as heading, translat",
+                "source": "examples"
+              },
+              {
+                "type": "media",
+                "variant": "column-width photograph with one caption line",
+                "source": "examples"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "span": 5,
+            "children": [
+              {
+                "type": "table",
+                "variant": "same table treatment as the English table",
+                "source": "word-family",
+                "mobilePresentation": "cards"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "actions",
+        "variant": "one filled mint button saying Look up a word, anchored to #l",
+        "source": "closing"
+      },
+      {
+        "type": "faq",
+        "variant": "question in body-bold, answer in reading text, no boxes",
+        "source": "faq"
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {},
+  "capabilities": [],
+  "toolSpecs": [
+  {
+    "id": "word-lookup",
+    "title": "Word lookup",
+    "jtbd": "Given a word typed in the box, trim it, lowercase it and match it against the site's published entry index (nyelip plus the five selip-family words with their KBBI meaning and English rendering); an exact or prefix match shows an entry card",
+    "inputs": [
+      {
+        "id": "word",
+        "kind": "text",
+        "label": "A word",
+        "placeholder": "nyelip",
+        "required": true
+      }
+    ],
+    "output": {
+      "label": "Entry card",
+      "description": "Headword, KBBI meaning, English equivalent and a source line; or a no-entry note with three nearest words and a KBBI search link"
+    },
+    "acceptance": [
+      {
+        "id": "nyelip",
+        "given": {
+          "word": "nyelip"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "nyelip"
+          },
+          {
+            "kind": "contains",
+            "value": "slip or tuck in"
+          },
+          {
+            "kind": "contains",
+            "value": "KBBI"
+          }
+        ]
+      },
+      {
+        "id": "family",
+        "given": {
+          "word": "Menyelipkan"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "menyelipkan"
+          },
+          {
+            "kind": "contains",
+            "value": "tuck something in between"
+          }
+        ]
+      },
+      {
+        "id": "miss",
+        "given": {
+          "word": "nyelipin"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "No entry yet"
+          },
+          {
+            "kind": "contains",
+            "value": "nyelip"
+          },
+          {
+            "kind": "contains",
+            "value": "KBBI"
+          }
+        ],
+        "expectedState": "error"
+      },
+      {
+        "id": "empty",
+        "given": {
+          "word": ""
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Type a word to look up"
+          }
+        ],
+        "expectedState": "error"
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "The word you type is checked in your browser against the entries published on this page and is not sent anywhere."
+  }
+],
+  "runtimeRequirements": {"requiresCapability":false,"requiredCapabilityOperations":[],"requiresAuth":false,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": null,
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "169cbba0576e8b87b7d00f88cbeb64d6afe14ad39c707834b67e9da4dc2a195f",
+  "assetPlan": [
+  {
+    "path": "/images/note-tucked-in-book.png",
+    "subject": "A paper note slipped between the pages of a book",
+    "purpose": "",
+    "alt": "A folded paper note tucked between the pages of an open book",
+    "source": "https://images.pexels.com/photos/34042182/pexels-photo-34042182.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/open-book-with-handwritten-notes-and-colorful-tabs-34042182/",
+    "license": "pexels-license",
+    "attribution": "N G via Pexels",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/",
+    "sectionId": "examples",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": "Set at column width with a 16px corner, one caption line in the small step",
+    "caption": "A note tucked between the pages: the first sense of nyelip."
+  },
+  {
+    "path": "/images/entities/en-tuck-between.svg",
+    "subject": "to tuck something in between",
+    "purpose": "",
+    "alt": "to tuck something in between",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "en-tuck-between",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/en-slip-in.svg",
+    "subject": "to slip in",
+    "purpose": "",
+    "alt": "to slip in",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "en-slip-in",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/en-dart-in.svg",
+    "subject": "to dart in, to slip away into",
+    "purpose": "",
+    "alt": "to dart in, to slip away into",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "en-dart-in",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/en-wedge-in.svg",
+    "subject": "to wedge in",
+    "purpose": "",
+    "alt": "to wedge in",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "en-wedge-in",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/en-tucked-away.svg",
+    "subject": "to get tucked away",
+    "purpose": "",
+    "alt": "to get tucked away",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "en-tucked-away",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/kata-selip.svg",
+    "subject": "selip",
+    "purpose": "",
+    "alt": "selip",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "kata-selip",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/kata-menyelip.svg",
+    "subject": "menyelip",
+    "purpose": "",
+    "alt": "menyelip",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "kata-menyelip",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/kata-menyelipkan.svg",
+    "subject": "menyelipkan",
+    "purpose": "",
+    "alt": "menyelipkan",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "kata-menyelipkan",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/kata-terselip.svg",
+    "subject": "terselip",
+    "purpose": "",
+    "alt": "terselip",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "kata-terselip",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/kata-selipan.svg",
+    "subject": "selipan",
+    "purpose": "",
+    "alt": "selipan",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "kata-selipan",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{--background:#16303f;--surface:#1e4152;--text:#e9f0f2;--accent:#b9e3c6;--on-accent:#16303f;--line:#3b5a6b;--radius:16px}\nhtml{background:var(--background)}\nbody{font-family:'Atkinson Hyperlegible',system-ui,sans-serif;color:var(--text);line-height:1.6;font-size:17px}\nh1,h2,h3{font-family:'Besley',Georgia,serif;font-weight:500;letter-spacing:-0.01em;text-wrap:balance}\np{text-wrap:pretty}\n.ss-tool{background:var(--surface);border-radius:var(--radius)}\nbutton.ss-primary,.ss-primary{background:#b9e3c6;color:#16303f;border:0;border-radius:10px;transition:background-color .3s ease-out}\n.ss-primary:hover{background:#d2f0df}\n.ss-primary:active{background:#9fd3b6}\n.ss-primary[aria-disabled=true]{filter:saturate(.5) brightness(.85)}\n.ss-primary:focus-visible,a:focus-visible{outline:2px solid #fff;outline-offset:3px}\ninput,select,textarea{border-radius:10px;border:1.5px solid #8fa9b8;background:#183746;color:var(--text);transition:border-color .3s ease-out}\ninput:hover{border-color:var(--accent)}\ninput:focus-visible{border-color:var(--accent);outline:2px solid var(--accent);outline-offset:2px}\ninput[aria-invalid=true]{border-color:#ffb4a2}\na{color:var(--accent)}\na.quiet-link{text-decoration:underline;text-underline-offset:3px}\na.quiet-link:hover{color:#fff}\na.quiet-link:active{color:#9fd3b6}\ntable th{font-family:'Besley',serif;font-weight:500}\n@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "word-lookup"
+  ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Besley:wght@400;700&display=swap"],
+  "ogImage": "/images/note-tucked-in-book.png",
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "Word",
+    "links": [
+      {
+        "label": "Nyelip",
+        "href": "/"
+      }
+    ]
+  },
+  {
+    "title": "Site",
+    "links": [
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      },
+      {
+        "label": "Privacy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms",
+        "href": "/terms/"
+      },
+      {
+        "label": "Cookies",
+        "href": "/cookies/"
+      }
+    ]
+  }
+],
+  "footerNote": "This is an independent site run by its owner. It is not affiliated with the Badan Pengembangan dan Pembinaan Bahasa (KBBI) or Wikikamus."
+}
