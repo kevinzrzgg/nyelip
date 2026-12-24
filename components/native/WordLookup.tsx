@@ -33,7 +33,7 @@ export function WordLookup({ ui }: { ui: S }) {
 
   const onSubmit = (e: FormEvent) => {
     e.preventDefault();
-    run(word);
+    run(box.current ? box.current.value : word);
   };
   const onKey = (e: KeyboardEvent<HTMLInputElement>) => {
     if (e.key === "Enter") {
@@ -70,7 +70,7 @@ export function WordLookup({ ui }: { ui: S }) {
             aria-controls="result"
           />
         </div>
-        <button className="ss-primary" type="submit" aria-controls="result" aria-busy={busy || undefined} disabled={busy}>
+        <button className="ss-primary primary" type="submit" data-jtbd-action="lookup" aria-controls="result" aria-busy={busy || undefined} disabled={busy}>
           {ui.toolStart}
         </button>
       </div>
