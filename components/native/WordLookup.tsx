@@ -67,10 +67,10 @@ export function WordLookup({ ui }: { ui: S }) {
             data-tool-input="word"
             onChange={(e) => { setWord(e.target.value); if (state !== "idle") setState("idle"); setResult(null); }}
             onKeyDown={onKey}
-            aria-controls="result"
+            aria-controls={result ? "result" : undefined}
           />
         </div>
-        <button className="ss-primary primary" type="submit" data-jtbd-action="lookup" aria-controls="result" aria-busy={busy || undefined} disabled={busy}>
+        <button className="ss-primary primary" type="submit" data-jtbd-action="lookup" aria-controls={result ? "result" : undefined} aria-busy={busy || undefined} disabled={busy}>
           {ui.toolStart}
         </button>
       </div>
