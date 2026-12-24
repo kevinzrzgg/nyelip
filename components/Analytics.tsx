@@ -40,9 +40,9 @@ export default function Analytics() {
     };
 
     const ga4 = tags.ga4;
-    if (typeof ga4 === "string" && ga4.trim()) {
+    if (typeof ga4 === "string" && ga4.trim() && !document.head.querySelector('script[src^="https://www.googletagmanager.com/gtag/js"]')) {
       w.dataLayer = w.dataLayer || [];
-      w.gtag = function (...args: unknown[]) { w.dataLayer.push(args); };
+      w.gtag = function (this: WindowWithAnalytics) { w.dataLayer.push(arguments); };
       w.gtag("js", new Date());
       w.gtag("config", ga4);
       add(`https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(ga4)}`);
