@@ -4,7 +4,7 @@ import { Points } from "@/components/Layout";
 import { uiStringsFor } from "@/lib/ui-strings";
 import type { ReactNode } from "react";
 
-export function Table({ section }: { section: PageSection }) {
+export function Table({ section }: { section: Pick<PageSection, "table"> }) {
   const t = section.table;
   if (!t) return null;
   return (
@@ -47,6 +47,7 @@ export function PageFaq({ content, className }: { content: PageContent; classNam
   return (
     <Section id="faq" title="Questions and answers" className={className}>
       <Faq items={content.faq.map((f) => ({ question: f.question, answer: f.answer }))} />
+      {content.faqTable ? <Table section={{ table: content.faqTable }} /> : null}
     </Section>
   );
 }

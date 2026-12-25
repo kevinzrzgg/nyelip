@@ -258,6 +258,52 @@
       "answer": "It says there is no entry yet, shows the three nearest words from the site's index (each one opens its own entry) and links to the KBBI search for the word you typed. The check runs in your browser, so the word you typed is not sent anywhere. If a published entry looks wrong, [tell us the word and what you expected](/contact/)."
     }
   ],
+  "faqTable": {
+    "caption": "The five words behind the answers above, one row each",
+    "columns": [
+      "Word",
+      "Write it when",
+      "Source"
+    ],
+    "rows": [
+      {
+        "cells": [
+          "nyelip",
+          "Chat, captions, speech: a thing slips in on its own",
+          "Wikikamus: nonformal"
+        ]
+      },
+      {
+        "cells": [
+          "menyelip",
+          "Standard prose for the same slipping in",
+          "KBBI"
+        ]
+      },
+      {
+        "cells": [
+          "menyelipkan",
+          "Someone puts something into a gap; it needs an object",
+          "KBBI"
+        ]
+      },
+      {
+        "cells": [
+          "terselip",
+          "Something has ended up wedged in between",
+          "KBBI"
+        ]
+      },
+      {
+        "cells": [
+          "selipan",
+          "The thing that was tucked in",
+          "KBBI"
+        ]
+      }
+    ],
+    "lastCheckedAt": "2026-12-24"
+  },
   "schema": {
     "@context": "https://schema.org",
     "@graph": [
