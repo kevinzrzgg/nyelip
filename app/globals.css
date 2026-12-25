@@ -108,7 +108,8 @@ summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
   .ss-tool { padding: 16px; }
   .result h3 { font-size: 26px; }
   .ss-scroll table, .ss-scroll thead, .ss-scroll tbody, .ss-scroll tr, .ss-scroll th, .ss-scroll td { display: block; width: 100%; }
-  .ss-scroll thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+	  .ss-scroll caption { display: block; width: 100%; min-width: 0; white-space: normal; }
+	  .ss-scroll thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
   .ss-scroll th, .ss-scroll td, .ss-scroll td:first-child { min-width: 0; white-space: normal; }
   .ss-scroll td { border-bottom: 0; padding-top: 0; }
   .ss-scroll tr { border-bottom: 1px solid var(--line); padding: 8px 0; }
