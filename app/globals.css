@@ -80,6 +80,11 @@ button.ss-primary:disabled, button.ss-primary[aria-disabled="true"] { filter: sa
 .result a { color: var(--accent); }
 @media (prefers-reduced-motion: reduce) { .result.hit, .result.near { animation: none; } * { transition: none !important; } }
 
+/* A page's supporting picture: kept modest inside the reading flow, its caption in the site's muted text. */
+.ny-note-figure { margin: 24px 0; max-inline-size: 340px; }
+.ny-note-figure img { display: block; width: 100%; height: auto; border-radius: var(--radius-sm); }
+.ny-note-figure figcaption { color: var(--muted); font-size: 15px; line-height: 1.5; margin-top: 10px; }
+
 /* Sections */
 .ss-section p, .ss-section li, .ss-lead, .ny-lede p { color: var(--text); font-size: 17px; }
 .ss-section a:not(.ss-button):not(.ss-primary) { color: var(--accent); text-underline-offset: 3px; }

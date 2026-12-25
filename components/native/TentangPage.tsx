@@ -22,6 +22,7 @@ export default function TentangPage({ content, config }: { route: Route; content
           <p><a className="ss-button-link" href="/#tool">{ui.backToTool}</a></p>
           <p><a href="/contact/">{ui.navContact}</a></p>
           <p><a href="/nyelip-di-gigi/">Nyelip di gigi artinya: makna, bentuk baku, dan bahasa Inggrisnya</a></p>
+          <p><a href="/kata/terselip/">Arti terselip: contoh kalimat dan bahasa Inggrisnya</a></p>
         </Section>
       </main>
       <SiteFooter config={config} />

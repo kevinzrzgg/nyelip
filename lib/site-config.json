@@ -184,6 +184,17 @@
       "navLabel": "Nyelip di gigi",
       "lastModified": "2026-12-25",
       "canonical": "/nyelip-di-gigi/"
+    },
+    {
+      "path": "/kata/terselip/",
+      "contentKey": "kata-terselip",
+      "role": "tool_variant",
+      "title": "Arti Terselip: Contoh Kalimat dan Bahasa Inggrisnya",
+      "description": "Makna terselip dalam bahasa Indonesia menurut KBBI, contoh kalimat nyata, bahasa Inggrisnya, dan bedanya dengan menyelipkan serta nyelip, lengkap dengan sumber.",
+      "index": true,
+      "navLabel": "terselip",
+      "lastModified": "2026-12-25",
+      "canonical": "/kata/terselip/"
     }
   ],
   "nav": [
@@ -194,6 +205,10 @@
     {
       "label": "menyelipkan",
       "href": "/kata/menyelipkan/"
+    },
+    {
+      "label": "terselip",
+      "href": "/kata/terselip/"
     },
     {
       "label": "Nyelip di gigi",
