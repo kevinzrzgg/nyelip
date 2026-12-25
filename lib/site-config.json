@@ -162,12 +162,27 @@
       "navLabel": "Tentang",
       "lastModified": "2026-12-24",
       "canonical": "/tentang/"
+    },
+    {
+      "path": "/kata/menyelipkan/",
+      "contentKey": "kata-menyelipkan",
+      "role": "tool_variant",
+      "title": "Arti Menyelipkan: Contoh Kalimat dan Bahasa Inggrisnya",
+      "description": "Arti kata menyelipkan dalam bahasa Indonesia menurut KBBI, contoh kalimat, arti bahasa Inggrisnya, dan hubungannya dengan kata dasar selip.",
+      "index": true,
+      "navLabel": "menyelipkan",
+      "lastModified": "2026-12-25",
+      "canonical": "/kata/menyelipkan/"
     }
   ],
   "nav": [
     {
       "label": "Nyelip",
       "href": "/"
+    },
+    {
+      "label": "menyelipkan",
+      "href": "/kata/menyelipkan/"
     },
     {
       "label": "Contact",

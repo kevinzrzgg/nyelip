@@ -13,8 +13,8 @@ function entryFile(entry: { word: string; meaning: string; english: string; sour
   return [entry.word, entry.meaning, entry.english, entry.source].filter(Boolean).join("\n") + "\n";
 }
 
-export function WordLookup({ ui }: { ui: S }) {
-  const [word, setWord] = useState("");
+export function WordLookup({ ui, initialWord = "", anchorMap }: { ui: S; initialWord?: string; anchorMap?: Record<string, string> }) {
+  const [word, setWord] = useState(initialWord);
   const [state, setState] = useState<State>("idle");
   const [result, setResult] = useState<Result | null>(null);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -53,6 +53,10 @@ export function WordLookup({ ui }: { ui: S }) {
     run(s);
   };
 
+  // A page may remap the entries' home-page anchors onto its own sections.
+  const anchorFor = (a: string) => anchorMap?.[a] ?? a;
+  // With initialWord the page loads with that word's entry already shown.
+  const shown = initialWord ? (lookup(initialWord) ?? SHOWN) : SHOWN;
   const hit = result?.kind === "hit" ? result.entry : null;
   const miss = result?.kind === "miss" ? result : null;
   const busy = state === "working";
@@ -68,6 +72,7 @@ export function WordLookup({ ui }: { ui: S }) {
             className="ss-word"
             type="text"
             placeholder={ui.wordPlaceholder}
+            defaultValue={initialWord || undefined}
             autoComplete="off"
             spellCheck={false}
             data-tool-input="word"
@@ -87,13 +92,13 @@ export function WordLookup({ ui }: { ui: S }) {
         ))}
         <span className="credit" data-shipsite-example-credit>{ui.exampleCredit}</span>
       </p>
-      {state === "idle" && !result && SHOWN?.kind === "hit" ? (
+      {state === "idle" && !result && shown?.kind === "hit" ? (
         <div className="result hit" data-tool-example-output="" role="group" aria-label={ui.resultLabel}>
-          <p className="src">{ui.exampleResult} “{SHOWN.entry.word}”</p>
-          <h3><mark>{SHOWN.entry.word}</mark></h3>
-          <p className="id">{SHOWN.entry.meaning}</p>
-          <p className="en">{ui.englishPrefix} {SHOWN.entry.english}</p>
-          <p className="src">{ui.sourcePrefix} {SHOWN.entry.source} · <a href={`#${SHOWN.entry.anchor}`}>{ui.readEntry}</a></p>
+          <p className="src">{ui.exampleResult} “{shown.entry.word}”</p>
+          <h3><mark>{shown.entry.word}</mark></h3>
+          <p className="id">{shown.entry.meaning}</p>
+          <p className="en">{ui.englishPrefix} {shown.entry.english}</p>
+          <p className="src">{ui.sourcePrefix} {shown.entry.source} · <a href={`#${anchorFor(shown.entry.anchor)}`}>{ui.readEntry}</a></p>
         </div>
       ) : null}
       {state === "error" && !result ? (
@@ -110,7 +115,7 @@ export function WordLookup({ ui }: { ui: S }) {
           <h3><mark>{hit.word}</mark></h3>
           <p className="id">{hit.meaning}</p>
           <p className="en">{ui.englishPrefix} {hit.english}</p>
-          <p className="src">{ui.sourcePrefix} {hit.source} · <a href={`#${hit.anchor}`}>{ui.readEntry}</a></p>
+          <p className="src">{ui.sourcePrefix} {hit.source} · <a href={`#${anchorFor(hit.anchor)}`}>{ui.readEntry}</a></p>
           <p className="ny-save">
             <a
               className="ss-button-link"
