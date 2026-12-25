@@ -718,7 +718,11 @@
     }
   ],
   "footerNote": "This is an independent site run by its owner. It is not affiliated with the Badan Pengembangan dan Pembinaan Bahasa (KBBI) or Wikikamus.",
+  "contactEmail": "hello@nyelip.online",
+  "attribution": false,
   "analyticsTags": {
-    "ga4": "G-P4XRQTFT1M"
+    "ga4": "G-P4XRQTFT1M",
+    "clarity": "zyc6gcrb24",
+    "gtm": "GTM-MVJ4KGG2"
   }
 }
