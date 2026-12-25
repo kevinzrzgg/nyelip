@@ -20,7 +20,27 @@
     {
       "id": "metode",
       "title": "Method",
-      "body": "Every definition is rewritten in this site's own words. KBBI entries are linked, not quoted, and no definition is published without a source that was actually read. A sense is kept only when both the Indonesian gloss and the English rendering can be pointed at a page that was opened, and a sentence that cannot be traced is left out rather than guessed. The same rule covers the root family: each derived form is checked on its own, so a meaning that fits one word is never copied onto the next. The [menyelipkan entry](/kata/menyelipkan/) is the worked example: its KBBI sense, its sentences and its English rendering are all checked on their own. The [terselip entry](/kata/terselip/) shows the harder case: the dictionary lists no entry for the word itself, so its reading is derived from the verified root entries and the derivation is recorded on the page."
+      "body": "Every definition is rewritten in this site's own words. KBBI entries are linked, not quoted, and no definition is published without a source that was actually read. A sense is kept only when both the Indonesian gloss and the English rendering can be pointed at a page that was opened, and a sentence that cannot be traced is left out rather than guessed. The same rule covers the root family: each derived form is checked on its own, so a meaning that fits one word is never copied onto the next. Two entries show how that plays out:",
+      "items": [
+        {
+          "title": "The worked example: menyelipkan",
+          "body": "The [menyelipkan entry](/kata/menyelipkan/): its KBBI sense, its sentences and its English rendering are all checked on their own."
+        },
+        {
+          "title": "The harder case: terselip",
+          "body": "The [terselip entry](/kata/terselip/): the dictionary lists no entry for the word itself, so its reading is derived from the verified root entries and the derivation is recorded on the page."
+        }
+      ],
+      "table": {
+        "caption": "The checks a sense passes before it is published",
+        "columns": ["Check", "What it rules out"],
+        "rows": [
+          { "cells": ["Source opened and read before it is named", "A definition written from a page nobody read"] },
+          { "cells": ["Indonesian gloss and English rendering both traced", "A sense that cannot be pointed at"] },
+          { "cells": ["Derived form checked on its own entry", "A meaning copied from one word onto the next"] },
+          { "cells": ["Link still points at the sense it was used for", "A link left as decoration"] }
+        ]
+      }
     },
     {
       "id": "coverage",
@@ -30,7 +50,15 @@
     {
       "id": "labels",
       "title": "Status labels",
-      "body": "Each entry marks the word as colloquial or formal, gives its English equivalent with the source of that equivalent, and shows a real example where one exists. The status is a label, not a ranking: colloquial means the sense is heard in speech, formal means a written source records it, and neither label invents a usage the sources do not show. Where no example was found, the entry says so instead of inventing a sentence."
+      "body": "Each entry marks the word as colloquial or formal, gives its English equivalent with the source of that equivalent, and shows a real example where one exists. The status is a label, not a ranking: colloquial means the sense is heard in speech, formal means a written source records it, and neither label invents a usage the sources do not show. Where no example was found, the entry says so instead of inventing a sentence.",
+      "table": {
+        "caption": "The two status labels",
+        "columns": ["Status", "What it means", "Example on this site"],
+        "rows": [
+          { "cells": ["colloquial", "The sense is heard in speech", "nyelip — the word chats, captions and comments use"] },
+          { "cells": ["formal", "A written source records it", "menyelipkan — listed in the KBBI"] }
+        ]
+      }
     },
     {
       "id": "corrections",
