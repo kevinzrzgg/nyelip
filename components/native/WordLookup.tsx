@@ -9,6 +9,10 @@ const SAMPLES = ["nyelip", "menyelipkan", "terselip"];
 const SHOWN = lookup(SAMPLES[0]);
 type State = "idle" | "working" | "success" | "error";
 
+function entryFile(entry: { word: string; meaning: string; english: string; source: string }): string {
+  return [entry.word, entry.meaning, entry.english, entry.source].filter(Boolean).join("\n") + "\n";
+}
+
 export function WordLookup({ ui }: { ui: S }) {
   const [word, setWord] = useState("");
   const [state, setState] = useState<State>("idle");
@@ -107,6 +111,17 @@ export function WordLookup({ ui }: { ui: S }) {
           <p className="id">{hit.meaning}</p>
           <p className="en">{ui.englishPrefix} {hit.english}</p>
           <p className="src">{ui.sourcePrefix} {hit.source} · <a href={`#${hit.anchor}`}>{ui.readEntry}</a></p>
+          <p className="ny-save">
+            <a
+              className="ss-button-link"
+              href={`data:text/plain;charset=utf-8,${encodeURIComponent(entryFile(hit))}`}
+              download={`${hit.word}.txt`}
+              data-shipsite-export="txt"
+              data-tool-download="txt"
+            >
+              Download this entry
+            </a>
+          </p>
         </div>
       ) : null}
       {miss ? (

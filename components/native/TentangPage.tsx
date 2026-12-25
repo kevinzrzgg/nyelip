@@ -11,7 +11,7 @@ export default function TentangPage({ content, config }: { route: Route; content
     <>
       <SiteHeader config={config} currentPath="/tentang/" />
       <main id="main" className="ny-legal">
-        <PageHeading content={content} />
+        <PageHeading content={content} aside={<p className="ny-updated">Last updated <time dateTime="2026-12-24">24 December 2026</time></p>} />
         {content.sections.map((section, index) => (
           <Section key={section.id} id={section.id} title={section.title} band={index % 2 === 1}>
             {inline(section.body)}

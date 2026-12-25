@@ -723,6 +723,10 @@
   "analyticsTags": {
     "ga4": "G-P4XRQTFT1M",
     "clarity": "zyc6gcrb24",
-    "gtm": "GTM-MVJ4KGG2"
+    "gtm": "GTM-MVJ4KGG2",
+    "plausible": {
+      "src": "https://plausible.shipsolo.io/js/script.js",
+      "domain": "nyelip.online"
+    }
   }
 }

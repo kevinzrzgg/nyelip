@@ -48,7 +48,7 @@ a { color: var(--accent-ink); }
 /* The lookup is the panel's one job, so its button takes a third of the row. */
 .lookup-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(200px, 34%); gap: 12px; align-items: end; }
 .lookup-field .ss-field-label { display: block; font-size: 15px; color: var(--muted); margin-bottom: 6px; }
-.ss-word { width: 100%; box-sizing: border-box; height: 52px; border-radius: var(--radius-sm); border: 1.5px solid #6f8a99; background: #183746; color: var(--text); font: inherit; font-size: 20px; padding: 0 16px; transition: border-color .3s ease-out; }
+.ss-word { width: 100%; box-sizing: border-box; height: 52px; border-radius: var(--radius-sm); border: 1.5px solid #8aa3b2; background: #183746; color: var(--text); font: inherit; font-size: 20px; padding: 0 16px; transition: border-color .3s ease-out; }
 .ss-word::placeholder { color: #9db3bf; }
 .ss-word:hover { border-color: #a7c0cd; }
 .ss-word:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(185, 227, 198, .25); }
@@ -87,6 +87,9 @@ button.ss-primary:disabled, button.ss-primary[aria-disabled="true"] { filter: sa
 table { border-collapse: collapse; width: 100%; }
 th, td { padding: 10px 14px; text-align: left; border-bottom: 1px solid var(--line); }
 th { font-family: var(--font-display); font-weight: 500; color: var(--accent); }
+/* A row label such as "to wedge in" is a term, not a three-letter stub: give it room, and on a phone put the term above its values. */
+	.ss-scroll table { table-layout: auto; }
+	.ss-scroll th, .ss-scroll td:first-child { min-width: 11rem; white-space: nowrap; }
 details.ss-faq, .ss-faq summary { cursor: pointer; }
 summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 
@@ -104,6 +107,11 @@ summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
   button.ss-primary { width: 100%; }
   .ss-tool { padding: 16px; }
   .result h3 { font-size: 26px; }
+  .ss-scroll table, .ss-scroll thead, .ss-scroll tbody, .ss-scroll tr, .ss-scroll th, .ss-scroll td { display: block; width: 100%; }
+  .ss-scroll thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .ss-scroll th, .ss-scroll td, .ss-scroll td:first-child { min-width: 0; white-space: normal; }
+  .ss-scroll td { border-bottom: 0; padding-top: 0; }
+  .ss-scroll tr { border-bottom: 1px solid var(--line); padding: 8px 0; }
 }
 
 /* Skip link: parked above the viewport inside the page gutter, never on the screen edge. */
