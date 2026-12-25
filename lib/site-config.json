@@ -173,6 +173,17 @@
       "navLabel": "menyelipkan",
       "lastModified": "2026-12-25",
       "canonical": "/kata/menyelipkan/"
+    },
+    {
+      "path": "/nyelip-di-gigi/",
+      "contentKey": "nyelip-di-gigi",
+      "role": "guide",
+      "title": "Nyelip di Gigi Artinya: Makna dan Bahasa Inggrisnya",
+      "description": "Arti nyelip di gigi, bentuk bakunya menurut KBBI, contoh kalimat bersumber, dan padanan bahasa Inggrisnya, dengan cara formal menyisip.",
+      "index": true,
+      "navLabel": "Nyelip di gigi",
+      "lastModified": "2026-12-25",
+      "canonical": "/nyelip-di-gigi/"
     }
   ],
   "nav": [
@@ -183,6 +194,10 @@
     {
       "label": "menyelipkan",
       "href": "/kata/menyelipkan/"
+    },
+    {
+      "label": "Nyelip di gigi",
+      "href": "/nyelip-di-gigi/"
     },
     {
       "label": "Contact",
