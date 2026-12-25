@@ -1,37 +1,41 @@
 import type { PageContent, Route, SiteConfig } from "@/lib/content";
-import { HeroTool, ToolFrame } from "@/components/Layout";
+import { Section, Points, inline } from "@/components/Layout";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
-import { PageFaq, PageSections } from "@/components/site/ContentViews";
-import { WordLookup } from "./WordLookup";
+import { PageFaq, PageHeading } from "@/components/site/ContentViews";
 import { uiStringsFor } from "@/lib/ui-strings";
 
 /**
- * The menyelipkan entry page, in the site's page family (header, hero tool,
- * sections, footer): the lookup box opens already filled with the word and
- * its entry shown, then the entry's own sections follow.
+ * The menyelipkan entry page, in the site's page family (header, page heading,
+ * sections, footer): a guide that teaches the word and hands the reader to the
+ * lookup tool, which lives in one place — on the home page's own tool section.
  */
 export default function MenyelipkanPage({ content, config }: { route: Route; content: PageContent; config: SiteConfig }) {
   const ui = uiStringsFor(config.language || "en");
   return (
     <>
       <SiteHeader config={config} currentPath="/kata/menyelipkan/" />
-      <main id="main" className="ny-home">
-        <HeroTool
-          id="tool-hero"
-          title={content.h1}
-          intro={content.heroText}
-          examples={
+      <main id="main" className="ny-legal">
+        <PageHeading
+          content={content}
+          aside={
             <p className="ny-updated">
               Last checked <time dateTime="2026-12-25" className="last-checked">25 December 2026</time>
             </p>
           }
-        >
-          <ToolFrame id="tool" label={ui.toolLabel}>
-            <WordLookup ui={ui} initialWord="menyelipkan" anchorMap={{ meaning: "arti" }} />
-          </ToolFrame>
-        </HeroTool>
-        <PageSections content={content} config={config} />
+        />
+        {content.sections.map((section) => (
+          <Section key={section.id} id={section.id} title={section.title} band={section.id === "examples"}>
+            {inline(section.body)}
+            {section.items?.length ? (
+              <Points items={section.items.map((item) => ({ title: item.title, text: item.body }))} />
+            ) : null}
+          </Section>
+        ))}
         <PageFaq content={content} />
+        <Section id="back" title={ui.contactBackTitle} band>
+          <p><a className="ss-button-link" href="/#tool">{ui.backToTool}</a></p>
+          <p><a href="/tentang/">{ui.aboutEntries}</a></p>
+        </Section>
       </main>
       <SiteFooter config={config} />
     </>
