@@ -30,6 +30,16 @@ a { color: var(--accent-ink); }
 .ss-hero-intro > *,
 .ny-lede p,
 .ss-page-head .lead { max-inline-size: 55ch; }
+/* The kit's --ss-measure (80ch) measures about 100+ characters on Atkinson, so
+   every reading paragraph inside the flow and the Points gets the site measure
+   too, not only direct children (Point bodies, aside and details paragraphs). */
+.ss-flow p,
+.ss-hero-intro p,
+.ss-point p,
+.ny-lede p { max-inline-size: 55ch; }
+/* Leads are display-size text: the kit's lead measure (880px), balanced. */
+.ss-lead,
+.lead { max-inline-size: min(100%, var(--ss-lead, 880px)); text-wrap: balance; }
 
 /* Chrome */
 .ss-header { background: var(--background); border-bottom: 0; }

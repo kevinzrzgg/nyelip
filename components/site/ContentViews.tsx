@@ -46,8 +46,8 @@ export function PageFaq({ content, className }: { content: PageContent; classNam
   if (!content.faq?.length) return null;
   return (
     <Section id="faq" title="Questions and answers" className={className}>
-      <Faq items={content.faq.map((f) => ({ question: f.question, answer: f.answer }))} />
       {content.faqTable ? <Table section={{ table: content.faqTable }} /> : null}
+      <Faq items={content.faq.map((f) => ({ question: f.question, answer: f.answer }))} />
     </Section>
   );
 }
