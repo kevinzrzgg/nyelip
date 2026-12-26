@@ -2,7 +2,7 @@
   "title": "Nyelip Artinya: Arti, Contoh Kalimat, dan Bahasa Inggrisnya",
   "description": "Arti kata nyelip dalam bahasa Indonesia, contoh kalimat, kata dasarnya, dan bahasa Inggrisnya, lengkap dengan sumbernya.",
   "h1": "What does nyelip mean?",
-  "heroText": "Type a word into the box and the page shows its entry: the meaning, example sentences and the English equivalent, each with the source it comes from. The word nyelip is the casual short form of menyelip: to slip or tuck something into a narrow gap. The Kamus Besar Bahasa Indonesia (KBBI) has no entry for nyelip itself, so this page explains it from its root word and from real use. It is free and needs no sign-in, and what you type stays in your browser ([privacy policy](/privacy/)). If an entry looks wrong, [tell us](/contact/).",
+  "heroText": "Type a word into the box. The entry shows the meaning, example sentences and the English equivalent, each with its source. It is free, needs no sign-in, and what you type stays in your browser ([privacy policy](/privacy/)). A wrong entry goes to [contact](/contact/).",
   "ctas": [
     {
       "label": "Look up a word",
@@ -19,26 +19,12 @@
     {
       "id": "meaning",
       "title": "Meaning in Indonesian",
-      "body": "Two dictionaries describe the root sense and one recorded line shows the casual one. The [KBBI entry for menyelip](https://kbbi.kemendikdasmen.go.id/entri/menyelip) defines it as menyusup and menyelinap, and [Wikikamus](https://id.wiktionary.org/wiki/menyelipkan) links it to menyelipkan.",
-      "items": [
-        {
-          "title": "To tuck something in between",
-          "body": "Put a thing into a gap between other things: a letter into a book, a note under a stack of papers. This is the sense behind the dictionary example menyelipkan surat ke dalam buku."
-        },
-        {
-          "title": "To slip in quietly or quickly",
-          "body": "The gloss [menyusup](https://kbbi.kemendikdasmen.go.id/entri/menyusup) means to slip into a place, and [menyelinap](https://kbbi.kemendikdasmen.go.id/entri/menyelinap) means to dart in or hide in a hurry, as a snake does into bushes. Here the thing goes in by itself."
-        },
-        {
-          "title": "To end up somewhere hidden",
-          "body": "A developer wrote in a [project note](https://github.com/AIRGG/Format-Currency-Rupiah) that files suka nyelip in a folder: they seemed to tuck themselves away where he could not find them (2020)."
-        }
-      ]
+      "body": "Nyelip is the casual short form of menyelip: to slip or tuck something into a narrow gap. The KBBI has no entry for it, so formal writing uses [menyelip](/kata/menyelip/) or [menyelipkan](/kata/menyelipkan/), where the glosses and sources are."
     },
     {
       "id": "english",
       "title": "English equivalent",
-      "body": "No English dictionary lists this word, so the lines below are plain renderings of the Indonesian glosses, not quotations. Pick the one that matches what slips in and who puts it there.",
+      "body": "No English dictionary lists this word. Pick the line that matches what slips in; how each line was checked is on [menyelip](/kata/menyelip/).",
       "table": {
         "caption": "English renderings of the dictionary glosses",
         "columns": [
@@ -124,30 +110,30 @@
     {
       "id": "examples",
       "title": "Contoh kalimat",
-      "body": "The first three sentences are written here to show the use; only the last is a quoted, real line. Each pairs an Indonesian sentence with its English translation.",
+      "body": "The first three sentences are written here; only the last is quoted. Sourced sentences for the standard forms are on [menyelip](/kata/menyelip/) and [menyelipkan](/kata/menyelipkan/).",
       "items": [
         {
           "title": "Kartu ATM-ku nyelip di balik kartu yang lain.",
-          "body": "My ATM card had slipped behind the other cards. Nothing put it there on purpose, so the form without an object fits."
+          "body": "My ATM card had slipped behind the other cards."
         },
         {
           "title": "Suratnya nyelip di antara halaman buku.",
-          "body": "The letter was tucked in between the pages of the book. A thin thing, a narrow space, and no one looking for it."
+          "body": "The letter was tucked in between the pages of the book."
         },
         {
           "title": "Dia nyelip ke antara orang ramai buat liat konser.",
-          "body": "He slipped in between the crowd to watch the concert. Here it is a person moving into a gap."
+          "body": "He slipped in between the crowd to watch the concert."
         },
         {
           "title": "Repot nyari di folder, suka nyelip ada di file mana.",
-          "body": "It is a hassle to search in folders: the files keep tucking themselves away in who knows which file. Quoted from a public project note on GitHub."
+          "body": "Files keep tucking themselves away. Quoted from a public project note on GitHub."
         }
       ]
     },
     {
       "id": "word-family",
       "title": "Kata dasar and its family",
-      "body": "Every form below is built on the root selip and has its own KBBI entry. Where these definitions come from, and how each is checked, is on the [about page](/tentang/). The short word explained on this page belongs to the second row's verb. The object-carrying form now has its own page: [menyelipkan](/kata/menyelipkan/). The formal verb behind this short word has its own page too: [menyelip](/kata/menyelip/). Type any word in the first column into the box above to open its entry.",
+      "body": "Each form has its own KBBI entry. Type a word from the first column, or open [menyelip](/kata/menyelip/) and [menyelipkan](/kata/menyelipkan/). How a row is checked is on the [about page](/tentang/).",
       "table": {
         "caption": "The selip word family in the KBBI",
         "columns": [
@@ -233,29 +219,29 @@
     {
       "id": "closing",
       "title": "Look up your next word",
-      "body": "The box at the top of this page finds every entry the site has published. When a word is missing it offers the three nearest entries and a KBBI search."
+      "body": "Type the next word in the box above. A miss offers the three nearest entries and a KBBI search. [Nyelip di gigi](/nyelip-di-gigi/) has its own page."
     }
   ],
   "faq": [
     {
       "question": "Is nyelip formal Indonesian?",
-      "answer": "No. [Wikikamus](https://id.wiktionary.org/wiki/nyelip) labels it nonformal, and the KBBI leaves it out while listing menyelip and menyelipkan. It suits chat, captions and speech. In an essay or a formal letter, write menyelipkan or menyisipkan instead."
+      "answer": "No. [Wikikamus](https://id.wiktionary.org/wiki/nyelip) marks it nonformal. In an essay write [menyelip](/kata/menyelip/)."
     },
     {
       "question": "What is the difference between nyelip and menyelipkan?",
-      "answer": "Menyelipkan needs an object: someone tucks something in. Nyelip, from menyelip, describes the thing that goes in, as when a card slips behind the others. The [KBBI](https://kbbi.kemendikdasmen.go.id/entri/menyelipkan) gives menyelipkan the meaning menyisipkan, to put into a gap."
+      "answer": "Nyelip is the thing that slips in. [Menyelipkan](/kata/menyelipkan/) needs an object. The [KBBI](https://kbbi.kemendikdasmen.go.id/entri/menyelipkan) glosses it as menyisipkan."
     },
     {
       "question": "Does nyelip mean something stuck between the teeth?",
-      "answer": "Some people search for nyelip di gigi. None of the dictionaries we read lists a separate sense for the teeth. The nearest is the general one, something wedged into a gap, which food between the teeth would fit. Treat that reading as a natural extension, not a dictionary definition."
+      "answer": "No separate sense. [Nyelip di gigi](/nyelip-di-gigi/) covers food wedged in a gap."
     },
     {
       "question": "Is this an official dictionary?",
-      "answer": "No. This is an independent site run by its owner. It is not affiliated with the Badan Pengembangan dan Pembinaan Bahasa, which publishes the KBBI, or with Wikikamus. It summarises their definitions and links each entry. See the [terms](/terms/)."
+      "answer": "No. Sources and method are on [about](/tentang/); the disclaimer is in the [terms](/terms/)."
     },
     {
       "question": "What happens when the box finds nothing?",
-      "answer": "It says there is no entry yet, shows the three nearest words from the site's index (each one opens its own entry) and links to the KBBI search for the word you typed. The check runs in your browser, so the word you typed is not sent anywhere. If a published entry looks wrong, [tell us the word and what you expected](/contact/)."
+      "answer": "The three nearest entries and a KBBI search, checked in your browser. A wrong entry goes to [contact](/contact/)."
     }
   ],
   "faqTable": {

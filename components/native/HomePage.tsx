@@ -17,7 +17,7 @@ export default function HomePage({ route, content, config }: { route: Route; con
           </ToolFrame>
         </HeroTool>
         <PageSections content={content} config={config} skip={["closing"]} />
-        <PageFaq content={content} />
+        <PageFaq content={content} showTable={false} />
         <PageClosing content={content} config={config} />
       </main>
       <SiteFooter config={config} />
