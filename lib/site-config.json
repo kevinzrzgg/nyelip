@@ -195,6 +195,17 @@
       "navLabel": "terselip",
       "lastModified": "2026-12-25",
       "canonical": "/kata/terselip/"
+    },
+    {
+      "path": "/kata/menyelip/",
+      "contentKey": "kata-menyelip",
+      "role": "tool_adjacent",
+      "title": "Arti Menyelip: Contoh Kalimat dan Bahasa Inggrisnya",
+      "description": "Arti menyelip dalam bahasa Indonesia, bedanya dengan menyelipkan dan terselip, contoh kalimat sehari-hari, dan padanan bahasa Inggrisnya.",
+      "index": true,
+      "navLabel": "Menyelip",
+      "lastModified": "2026-12-26",
+      "canonical": "/kata/menyelip/"
     }
   ],
   "nav": [
@@ -205,6 +216,10 @@
     {
       "label": "menyelipkan",
       "href": "/kata/menyelipkan/"
+    },
+    {
+      "label": "Menyelip",
+      "href": "/kata/menyelip/"
     },
     {
       "label": "terselip",
@@ -733,6 +748,10 @@
         {
           "label": "Nyelip",
           "href": "/"
+        },
+        {
+          "label": "Menyelip",
+          "href": "/kata/menyelip/"
         }
       ]
     },
