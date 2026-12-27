@@ -13,6 +13,7 @@
   --edge: #6f8a99;
   --radius: 16px;
   --radius-sm: 10px;
+  --ny-measure: 642px;
   --font-display: "Besley", Georgia, "Times New Roman", serif;
   --font-text: "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
@@ -23,20 +24,20 @@ a { color: var(--accent-ink); }
 .ss-skip:focus { outline: 3px solid var(--accent); outline-offset: 2px; }
 ::selection { background: var(--accent); color: var(--on-accent); }
 
-/* Reading measure: body copy keeps a line of about 45–90 characters. Atkinson
-   fits roughly 1.3 characters per ch, so the kit's 80ch cap measured past 100
-   characters on this font; 55ch lands near 70 characters a line. */
+/* Reading measure: body copy keeps ONE fixed width everywhere. A ch tracks the
+   element's own font-size, so 55ch measured 606px on 17px text and 642px on
+   18px text — two paragraph widths per page. 642px is about 73 Atkinson
+   characters, inside the 45–90 character line the kit asks for. */
 .ss-flow > :where(p, ul, ol, dl, blockquote),
 .ss-hero-intro > *,
 .ny-lede p,
-.ss-page-head .lead { max-inline-size: 55ch; }
-/* The kit's --ss-measure (80ch) measures about 100+ characters on Atkinson, so
-   every reading paragraph inside the flow and the Points gets the site measure
+.ss-page-head .lead { max-inline-size: var(--ny-measure); }
+/* Every reading paragraph inside the flow and the Points gets the same measure
    too, not only direct children (Point bodies, aside and details paragraphs). */
 .ss-flow p,
 .ss-hero-intro p,
 .ss-point p,
-.ny-lede p { max-inline-size: 55ch; }
+.ny-lede p { max-inline-size: var(--ny-measure); }
 /* Leads are display-size text: the kit's lead measure (880px), balanced. */
 .ss-lead,
 .lead { max-inline-size: min(100%, var(--ss-lead, 880px)); text-wrap: balance; }
