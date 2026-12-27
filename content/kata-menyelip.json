@@ -1,0 +1,78 @@
+{
+  "title": "Arti Menyelip: Contoh Kalimat dan Bahasa Inggrisnya",
+  "description": "Arti menyelip dalam bahasa Indonesia, bedanya dengan menyelipkan dan terselip, contoh kalimat sehari-hari, dan padanan bahasa Inggrisnya.",
+  "h1": "Arti Menyelip",
+  "heroText": "If your search was arti menyelip, the meaning in our words is to slip in or wedge into a narrow gap.",
+  "ctas": [
+    {
+      "label": "Open the word lookup",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "How we verify entries",
+      "href": "/tentang/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "lookup",
+      "title": "The standard form behind nyelip",
+      "body": "This is the result for the input menyelip. Menyelip is the standard form behind colloquial nyelip, built on the root [selip](https://kbbi.kemdikbud.go.id/entri/selip). KBBI lists [menyelip](https://kbbi.kemdikbud.go.id/entri/menyelip) and does not list [nyelip](https://kbbi.kemdikbud.go.id/entri/nyelip). The opening is our paraphrase of that listed sense, not a copy of the dictionary line."
+    },
+    {
+      "id": "neighbouring-forms",
+      "title": "Menyelipkan and terselip",
+      "body": "Against the sense in the opening, [menyelipkan](/kata/menyelipkan/) is putting a thing into a gap, and [terselip](/kata/terselip/) is ending up hidden. Those are the senses already on those live pages."
+    },
+    {
+      "id": "example-sentences",
+      "title": "Example sentences",
+      "body": "Everyday lines, with English beside each one. Every line below is written to show the use. None is quoted from a read source.",
+      "items": [
+        {
+          "title": "Surat itu menyelip di antara tumpukan kertas.",
+          "body": "The letter slipped in among the stack of papers."
+        },
+        {
+          "title": "Koinnya menyelip di celah jok.",
+          "body": "The coin wedged into a gap in the seat."
+        },
+        {
+          "title": "Anak itu menyelip di sela pagar.",
+          "body": "The child slipped into a gap in the fence."
+        }
+      ]
+    },
+    {
+      "id": "english-equivalents",
+      "title": "English equivalents",
+      "body": "Slip in and wedge in — the wording in the opening — are plain renderings of the Indonesian sense, not quotations from an English dictionary. The source is this site's own rendering, marked the way the home page marks English."
+    },
+    {
+      "id": "formal-and-colloquial",
+      "title": "Formal and colloquial",
+      "body": "Colloquial use is nyelip: chat messages, video captions, and comments. Formal use is menyelip: a report, a school essay, or official correspondence. That is the same formal-versus-colloquial marking as the home page."
+    },
+    {
+      "id": "check-the-word",
+      "title": "Check the word",
+      "body": "Check the word in the lookup already on the [home page](/)."
+    },
+    {
+      "id": "look-up",
+      "title": "Look up",
+      "body": "[Look up](/kata/menyelip/#lookup)."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does KBBI list nyelip?",
+      "answer": "No. The first section links the empty entry and the listed menyelip entry."
+    },
+    {
+      "question": "Where is the source method written?",
+      "answer": "On the [about page](/tentang/)."
+    }
+  ]
+}

@@ -14,9 +14,10 @@ function entryFile(entry: { word: string; meaning: string; english: string; sour
 }
 
 export function WordLookup({ ui, initialWord = "", anchorMap }: { ui: S; initialWord?: string; anchorMap?: Record<string, string> }) {
+  const preset = initialWord ? lookup(initialWord) : null;
   const [word, setWord] = useState(initialWord);
-  const [state, setState] = useState<State>("idle");
-  const [result, setResult] = useState<Result | null>(null);
+  const [state, setState] = useState<State>(preset?.kind === "hit" ? "success" : "idle");
+  const [result, setResult] = useState<Result | null>(preset);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const box = useRef<HTMLInputElement>(null);
 
