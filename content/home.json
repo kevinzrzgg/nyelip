@@ -133,88 +133,7 @@
     {
       "id": "word-family",
       "title": "Kata dasar and its family",
-      "body": "Each form has its own KBBI entry. Type a word from the first column, or open [menyelip](/kata/menyelip/) and [menyelipkan](/kata/menyelipkan/). How a row is checked is on the [about page](/tentang/).",
-      "table": {
-        "caption": "The selip word family in the KBBI",
-        "columns": [
-          "Word",
-          "KBBI meaning",
-          "English"
-        ],
-        "rows": [
-          {
-            "cells": [
-              "selip",
-              "susup (to slip in); also said of a skidding car",
-              "slip in"
-            ],
-            "status": "working",
-            "recordKey": "kata-selip",
-            "evidenceRefs": [
-              "ev_020"
-            ],
-            "observedAt": "2026-12-24",
-            "sourceUrl": "https://kbbi.kemendikdasmen.go.id/entri/selip"
-          },
-          {
-            "cells": [
-              "menyelip",
-              "menyusup; menyelinap",
-              "slip or tuck in"
-            ],
-            "status": "working",
-            "recordKey": "kata-menyelip",
-            "evidenceRefs": [
-              "ev_023"
-            ],
-            "observedAt": "2026-12-24",
-            "sourceUrl": "https://kbbi.kemendikdasmen.go.id/entri/menyelip"
-          },
-          {
-            "cells": [
-              "menyelipkan",
-              "memasukkan di antara beberapa buah benda; menyisipkan",
-              "tuck something in between"
-            ],
-            "status": "working",
-            "recordKey": "kata-menyelipkan",
-            "evidenceRefs": [
-              "ev_022"
-            ],
-            "observedAt": "2026-12-24",
-            "sourceUrl": "https://kbbi.kemendikdasmen.go.id/entri/menyelipkan"
-          },
-          {
-            "cells": [
-              "terselip",
-              "termasuk di antara beberapa benda; tersisip",
-              "wedged in between"
-            ],
-            "status": "working",
-            "recordKey": "kata-terselip",
-            "evidenceRefs": [
-              "ev_027"
-            ],
-            "observedAt": "2026-12-24",
-            "sourceUrl": "https://kbbi.kemendikdasmen.go.id/entri/terselip"
-          },
-          {
-            "cells": [
-              "selipan",
-              "sesuatu yang diselipkan",
-              "something tucked in"
-            ],
-            "status": "working",
-            "recordKey": "kata-selipan",
-            "evidenceRefs": [
-              "ev_024"
-            ],
-            "observedAt": "2026-12-24",
-            "sourceUrl": "https://kbbi.kemendikdasmen.go.id/entri/selipan"
-          }
-        ],
-        "lastCheckedAt": "2026-12-24"
-      }
+      "body": "Each form has its own KBBI entry, and [menyelip](/kata/menyelip/), [menyelipkan](/kata/menyelipkan/) and [terselip](/kata/terselip/) have their own pages here: [selip](https://kbbi.kemendikdasmen.go.id/entri/selip) — susup (to slip in), also said of a skidding car — \"slip in\"; [menyelip](https://kbbi.kemendikdasmen.go.id/entri/menyelip) — menyusup, menyelinap — \"slip or tuck in\"; [menyelipkan](https://kbbi.kemendikdasmen.go.id/entri/menyelipkan) — memasukkan di antara beberapa buah benda, menyisipkan — \"tuck something in between\"; [terselip](https://kbbi.kemendikdasmen.go.id/entri/terselip) — termasuk di antara beberapa benda, tersisip — \"wedged in between\"; [selipan](https://kbbi.kemendikdasmen.go.id/entri/selipan) — sesuatu yang diselipkan — \"something tucked in\". Type any of them into the box above. How a gloss is checked is on the [about page](/tentang/)."
     },
     {
       "id": "closing",
@@ -230,18 +149,6 @@
     {
       "question": "What is the difference between nyelip and menyelipkan?",
       "answer": "Nyelip is the thing that slips in. [Menyelipkan](/kata/menyelipkan/) needs an object. The [KBBI](https://kbbi.kemendikdasmen.go.id/entri/menyelipkan) glosses it as menyisipkan."
-    },
-    {
-      "question": "Does nyelip mean something stuck between the teeth?",
-      "answer": "No separate sense. [Nyelip di gigi](/nyelip-di-gigi/) covers food wedged in a gap."
-    },
-    {
-      "question": "Is this an official dictionary?",
-      "answer": "No. Sources and method are on [about](/tentang/); the disclaimer is in the [terms](/terms/)."
-    },
-    {
-      "question": "What happens when the box finds nothing?",
-      "answer": "The three nearest entries and a KBBI search, checked in your browser. A wrong entry goes to [contact](/contact/)."
     }
   ],
   "faqTable": {
@@ -339,30 +246,6 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Menyelipkan needs an object: someone tucks something in. Nyelip, from menyelip, describes the thing that goes in, as when a card slips behind the others. The KBBI gives menyelipkan the meaning menyisipkan, to put into a gap."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does nyelip mean something stuck between the teeth?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Some people search for nyelip di gigi. None of the dictionaries we read lists a separate sense for the teeth. The nearest is the general one, something wedged into a gap, which food between the teeth would fit. Treat that reading as a natural extension, not a dictionary definition."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is this an official dictionary?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. This is an independent site run by its owner. It is not affiliated with the Badan Pengembangan dan Pembinaan Bahasa, which publishes the KBBI, or with Wikikamus. It summarises their definitions and links each entry."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What happens when the box finds nothing?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "It says there is no entry yet, shows the three nearest words from the site's index (each one opens its own entry) and links to the KBBI search for the word you typed. The check runs in your browser, so the word you typed is not sent anywhere. If a published entry looks wrong, tell us the word and what you expected."
             }
           }
         ]
