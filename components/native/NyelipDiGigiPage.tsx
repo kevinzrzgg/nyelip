@@ -33,7 +33,13 @@ export default function NyelipDiGigiPage({ content, config }: { route: Route; co
           </Section>
         ) : null}
         {content.sections.map((section, index) => (
-          <Section key={section.id} id={section.id} title={section.title} band={index % 2 === 1}>
+          <Section
+            key={section.id}
+            id={section.id}
+            title={section.title}
+            band={index % 2 === 1}
+            aside={guideAside(section.id)}
+          >
             {inline(section.body)}
             {section.id === "examples" && section.items?.length ? (
               <Cards>
@@ -58,4 +64,41 @@ export default function NyelipDiGigiPage({ content, config }: { route: Route; co
       <SiteFooter config={config} />
     </>
   );
+}
+
+/** What each prose section carries beside its column: the KBBI status list, the formal-writing status and the worked run — each restated from its section's own copy, so no reading column sits half empty. */
+function guideAside(id: string) {
+  switch (id) {
+    case "kbbi-view":
+      return (
+        <>
+          <p><strong>What KBBI lists</strong></p>
+          <ul>
+            <li><a href="https://kbbi.kemdikbud.go.id/entri/selip">selip</a> — the root, listed</li>
+            <li><a href="https://kbbi.kemdikbud.go.id/entri/menyelip">menyelip</a> — the standard me- form, listed</li>
+            <li>nyelip — no entry: a colloquial variant of a listed word</li>
+          </ul>
+        </>
+      );
+    case "formal-menyisip":
+      return (
+        <>
+          <p><strong>Formal-writing status</strong></p>
+          <ul>
+            <li>menyelip — verified: KBBI-listed, the safe standard choice</li>
+            <li><a href="https://kbbi.kemdikbud.go.id/entri/menyisip">menyisip</a> — candidate: not yet verified from a read source</li>
+            <li>nyelip — colloquial: keep it out of formal writing</li>
+          </ul>
+        </>
+      );
+    case "next-word":
+      return (
+        <>
+          <p><strong>A worked run</strong></p>
+          <p>Type sisa makanan nyelip di gigi. The lookup searches for a single word it has an entry for; a whole sentence does not match, so it falls back to nyelip and shows the entry — the colloquial sense, the link to the menyelip entry on KBBI, and the English rendering.</p>
+        </>
+      );
+    default:
+      return undefined;
+  }
 }
