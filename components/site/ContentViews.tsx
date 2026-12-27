@@ -42,10 +42,10 @@ export function PageSections({ content, config, skip = [] as string[] }: { conte
   );
 }
 
-export function PageFaq({ content, className, showTable = true }: { content: PageContent; className?: string; showTable?: boolean }) {
+export function PageFaq({ content, className, showTable = true, lead }: { content: PageContent; className?: string; showTable?: boolean; lead?: string }) {
   if (!content.faq?.length) return null;
   return (
-    <Section id="faq" title="Questions and answers" className={className}>
+    <Section id="faq" title="Questions and answers" lead={lead} className={className}>
       {showTable && content.faqTable ? <Table section={{ table: content.faqTable }} /> : null}
       <Faq items={content.faq.map((f) => ({ question: f.question, answer: f.answer }))} />
     </Section>

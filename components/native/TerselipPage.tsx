@@ -12,6 +12,9 @@ import { uiStringsFor } from "@/lib/ui-strings";
  */
 export default function TerselipPage({ content, config }: { route: Route; content: PageContent; config: SiteConfig }) {
   const ui = uiStringsFor(config.language || "en");
+  // The content's "faq" section is only the FAQ's intro line; it becomes the
+  // lead of PageFaq's section, so the page keeps one #faq heading/anchor.
+  const faqIntro = content.sections.find((s) => s.id === "faq")?.body;
   return (
     <>
       <SiteHeader config={config} currentPath="/kata/terselip/" />
@@ -35,6 +38,10 @@ export default function TerselipPage({ content, config }: { route: Route; conten
           </ToolFrame>
         </HeroTool>
         {content.sections.map((section) => (
+          // The content's "faq" section is only the FAQ's intro line; PageFaq
+          // below renders the one Questions-and-answers section with it as lead,
+          // so the page keeps a single #faq heading (its anchor stays live).
+          section.id === "faq" ? null : (
           <Section key={section.id} id={section.id} title={section.title} band={section.id === "contoh"}>
             {inline(section.body)}
             {section.id === "arti" ? <NoteFigure /> : null}
@@ -42,8 +49,9 @@ export default function TerselipPage({ content, config }: { route: Route; conten
               <Points items={section.items.map((item) => ({ title: item.title, text: item.body }))} />
             ) : null}
           </Section>
+          )
         ))}
-        <PageFaq content={content} />
+        <PageFaq content={content} lead={faqIntro} />
         <Section id="back" title={ui.contactBackTitle} band>
           <p><a className="ss-button-link" href="/#tool">{ui.backToTool}</a></p>
           <p><a href="/tentang/">{ui.aboutEntries}</a></p>
