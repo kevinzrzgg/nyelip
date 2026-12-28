@@ -44,6 +44,8 @@ const primary = {
   contactAsideTitle: "What reaches us",
   contactAsideBody: "A wrong meaning, a missing word or a broken example: every message is read before the entry index changes. Write the word as you saw it and, if you can, where you saw it.",
   contactBackTitle: "Back to the lookup",
+  closingLine: "The box above is still set to this word — type the next one over it and press Look up.",
+  closingLineGuide: "The lookup lives on the home page — open it there and look up your next word.",
   aboutEntries: "Where the definitions come from",
 } satisfies Record<string, string>;
 
