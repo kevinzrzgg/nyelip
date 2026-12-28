@@ -1,6 +1,6 @@
 import { Fragment } from "react";
 import type { PageContent, Route, SiteConfig } from "@/lib/content";
-import { Section, Cards, Points, inline } from "@/components/Layout";
+import { Section, Closing, Cards, Points, inline } from "@/components/Layout";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { PageFaq, PageHeading } from "@/components/site/ContentViews";
 import { uiStringsFor } from "@/lib/ui-strings";
@@ -56,10 +56,12 @@ export default function NyelipDiGigiPage({ content, config }: { route: Route; co
           </Section>
         ))}
         <PageFaq content={content} />
-        <Section id="back" title={ui.contactBackTitle} band>
-          <p><a className="ss-button-link" href="/#tool">{ui.backToTool}</a></p>
-          <p><a href="/tentang/">{ui.aboutEntries}</a></p>
-        </Section>
+        <Closing
+          id="back"
+          title={ui.contactBackTitle}
+          line={ui.closingLineGuide}
+          action={<a className="ss-button-link" href="/#tool">{ui.toolStart}</a>}
+        />
       </main>
       <SiteFooter config={config} />
     </>

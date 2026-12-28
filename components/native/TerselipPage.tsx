@@ -1,5 +1,5 @@
 import type { PageContent, Route, SiteConfig } from "@/lib/content";
-import { HeroTool, ToolFrame, Section, Points, inline } from "@/components/Layout";
+import { HeroTool, ToolFrame, Section, Closing, Points, inline } from "@/components/Layout";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { PageFaq } from "@/components/site/ContentViews";
 import { WordLookup } from "./WordLookup";
@@ -52,10 +52,12 @@ export default function TerselipPage({ content, config }: { route: Route; conten
           )
         ))}
         <PageFaq content={content} lead={faqIntro} />
-        <Section id="back" title={ui.contactBackTitle} band>
-          <p><a className="ss-button-link" href="/#tool">{ui.backToTool}</a></p>
-          <p><a href="/tentang/">{ui.aboutEntries}</a></p>
-        </Section>
+        <Closing
+          id="back"
+          title={ui.contactBackTitle}
+          line={ui.closingLine}
+          action={<a className="ss-button-link" href="#tool">{ui.toolStart}</a>}
+        />
       </main>
       <SiteFooter config={config} />
     </>

@@ -18,7 +18,7 @@
     {
       "id": "lookup",
       "title": "The standard form behind nyelip",
-      "body": "This is the result for the input menyelip. Menyelip is the standard form behind colloquial nyelip, built on the root [selip](https://kbbi.kemdikbud.go.id/entri/selip). KBBI lists [menyelip](https://kbbi.kemdikbud.go.id/entri/menyelip) and does not list [nyelip](https://kbbi.kemdikbud.go.id/entri/nyelip). The opening is our paraphrase of that listed sense, not a copy of the dictionary line."
+      "body": "This is the result for the word already in the box. It is the standard form behind colloquial nyelip, built on the root [selip](https://kbbi.kemdikbud.go.id/entri/selip). KBBI lists [menyelip](https://kbbi.kemdikbud.go.id/entri/menyelip) and does not list [nyelip](https://kbbi.kemdikbud.go.id/entri/nyelip). The opening is our paraphrase of that listed sense, not a copy of the dictionary line."
     },
     {
       "id": "neighbouring-forms",
@@ -68,7 +68,7 @@
   "faq": [
     {
       "question": "Does KBBI list nyelip?",
-      "answer": "No. The first section links the empty entry and the listed menyelip entry."
+      "answer": "No. The first section links the empty entry and the listed standard entry."
     },
     {
       "question": "Where is the source method written?",

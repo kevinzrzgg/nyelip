@@ -1,5 +1,5 @@
 import type { PageContent, Route, SiteConfig } from "@/lib/content";
-import { Section, Cards, Points, ToolFrame, inline } from "@/components/Layout";
+import { Closing, Section, Cards, Points, ToolFrame, inline } from "@/components/Layout";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { PageFaq, PageHeading } from "@/components/site/ContentViews";
 import { WordLookup } from "./WordLookup";
@@ -48,10 +48,12 @@ export default function MenyelipPage({ content, config }: { route: Route; conten
           </Section>
         ))}
         <PageFaq content={content} />
-        <Section id="back" title={ui.contactBackTitle} band>
-          <p><a className="ss-button-link" href="/#tool">{ui.backToTool}</a></p>
-          <p><a href="/tentang/">{ui.aboutEntries}</a></p>
-        </Section>
+        <Closing
+          id="back"
+          title={ui.contactBackTitle}
+          line={ui.closingLine}
+          action={<a className="ss-button-link" href="#tool">{ui.toolStart}</a>}
+        />
       </main>
       <SiteFooter config={config} />
     </>
