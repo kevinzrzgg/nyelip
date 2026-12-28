@@ -206,12 +206,27 @@
       "navLabel": "Menyelip",
       "lastModified": "2026-12-26",
       "canonical": "/kata/menyelip/"
+    },
+    {
+      "path": "/kata/selip/",
+      "contentKey": "kata-selip",
+      "role": "tool_variant",
+      "title": "Arti Selip: Contoh Kalimat dan Bahasa Inggrisnya",
+      "description": "Arti kata selip dalam KBBI, contoh kalimat, perbedaannya dengan nyelip dan menyelip, serta bahasa Inggrisnya, lengkap dengan sumbernya.",
+      "index": true,
+      "navLabel": "selip",
+      "lastModified": "2026-12-28",
+      "canonical": "/kata/selip/"
     }
   ],
   "nav": [
     {
       "label": "Nyelip",
       "href": "/"
+    },
+    {
+      "label": "selip",
+      "href": "/kata/selip/"
     },
     {
       "label": "menyelipkan",
