@@ -12,6 +12,7 @@ import TermsPage from "./TermsPage";
 import TentangPage from "./TentangPage";
 import MenyelipkanPage from "./MenyelipkanPage";
 import TerselipPage from "./TerselipPage";
+import SelipPage from "./SelipPage";
 import MenyelipPage from "./MenyelipPage";
 import NyelipDiGigiPage from "./NyelipDiGigiPage";
 
@@ -32,6 +33,7 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/tentang/": TentangPage,
   "/kata/menyelipkan/": MenyelipkanPage,
   "/kata/terselip/": TerselipPage,
+  "/kata/selip/": SelipPage,
   "/kata/menyelip/": MenyelipPage,
   "/nyelip-di-gigi/": NyelipDiGigiPage,
   "/privacy/": PrivacyPage,
