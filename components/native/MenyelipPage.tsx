@@ -27,11 +27,16 @@ export default function MenyelipPage({ content, config }: { route: Route; conten
         />
         {content.sections.map((section) => (
           <Section key={section.id} id={section.id} title={section.title} band={section.id === "example-sentences"}>
-            {inline(section.body)}
+            {section.id === "lookup" ? null : inline(section.body)}
             {section.id === "lookup" ? (
-              <ToolFrame id="tool" label={ui.toolLabel}>
-                <WordLookup ui={ui} initialWord="menyelip" anchorMap={{ meaning: "meaning", english: "english" }} />
-              </ToolFrame>
+              <>
+                <ToolFrame id="tool" label={ui.toolLabel}>
+                  <WordLookup ui={ui} initialWord="menyelip" anchorMap={{ meaning: "meaning", english: "english" }} />
+                </ToolFrame>
+                {/* The result explanation sits under the tool, not above it: the first
+                    screen keeps only the lede and the checked date above the tool. */}
+                {inline(section.body)}
+              </>
             ) : null}
             {section.id === "example-sentences" && section.items?.length ? (
               <Cards>
