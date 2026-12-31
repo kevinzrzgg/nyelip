@@ -66,11 +66,11 @@ export function PageClosing({ content, config, toolId = "tool" }: { content: Pag
   );
 }
 
-export function PageHeading({ content, aside }: { content: PageContent; aside?: ReactNode }) {
+export function PageHeading({ content, aside, displayTitle }: { content: PageContent; aside?: ReactNode; displayTitle?: boolean }) {
   return (
     <header className="ss-page-head ss-lines">
       <div className="ss-container">
-        <h1>{content.h1}</h1>
+        <h1 className={displayTitle ? "ny-display-title" : undefined}>{content.h1}</h1>
         <p className="lead">{content.heroText}</p>
         {aside}
       </div>
