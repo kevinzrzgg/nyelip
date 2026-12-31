@@ -41,6 +41,19 @@ export default function NyelipDiGigiPage({ content, config }: { route: Route; co
             aside={guideAside(section.id)}
           >
             {inline(section.body)}
+            {section.id === "nyelip-artinya" ? (
+              <>
+                <p><strong>Word card</strong></p>
+                <Points
+                  items={[
+                    { key: "w", title: "Word", text: "nyelip — everyday, colloquial Indonesian" },
+                    { key: "m", title: "Meaning", text: "to slip in or squeeze into a narrow gap" },
+                    { key: "s", title: "Standard form", text: "menyelip, the KBBI-listed me- word" },
+                    { key: "r", title: "Root", text: "selip, also listed" },
+                  ]}
+                />
+              </>
+            ) : null}
             {section.table ? <Table section={section} /> : null}
             {(section.id === "examples" || section.id === "contoh-kalimat") && section.items?.length ? (
               <Cards>
@@ -72,20 +85,6 @@ export default function NyelipDiGigiPage({ content, config }: { route: Route; co
 /** What each prose section carries beside its column: a definition card, the KBBI status list, the formal-writing status, a one-line summary and the worked run — each restated from its section's own copy, so no reading column sits half empty. */
 function guideAside(id: string) {
   switch (id) {
-    case "nyelip-artinya":
-      return (
-        <>
-          <p><strong>Word card</strong></p>
-          <Points
-          items={[
-            { key: "w", title: "Word", text: "nyelip — everyday, colloquial Indonesian" },
-            { key: "m", title: "Meaning", text: "to slip in or squeeze into a narrow gap" },
-            { key: "s", title: "Standard form", text: "menyelip, the KBBI-listed me- word" },
-            { key: "r", title: "Root", text: "selip, also listed" },
-          ]}
-        />
-        </>
-      );
     case "what-it-means":
       return (
         <>
