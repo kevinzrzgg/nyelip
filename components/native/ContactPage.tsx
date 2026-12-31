@@ -11,7 +11,7 @@ export default function ContactPage({ content, config }: { route: Route; content
     <>
       <SiteHeader config={config} currentPath="/contact/" />
       <main id="main" className="ny-contact">
-        <PageHeading content={content} />
+        <PageHeading content={content} displayTitle />
         <section className="ss-section ss-lines ss-band" id="write" aria-labelledby="write-title">
           <div className="ss-container">
             <div className="ss-body">

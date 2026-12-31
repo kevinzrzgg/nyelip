@@ -32,6 +32,12 @@ a { color: var(--accent-ink); }
 .ss-hero-intro > *,
 .ny-lede p,
 .ss-page-head .lead { max-inline-size: var(--ny-measure); }
+/* Display-level page title: the kit sizes a plain page h1 at the display step
+   (frame.css's article-title rule) but PageHeading nests the h1 inside
+   .ss-container, so that rule never fires; a page asks for the display step
+   explicitly with this class. The contact page uses it so its 36px fallback
+   title stands clearly apart from the 17px copy. */
+.ny-display-title { font-size: var(--step-4); line-height: 1.13; }
 /* Every reading paragraph inside the flow and the Points gets the same measure
    too, not only direct children (Point bodies, aside and details paragraphs). */
 .ss-flow p,
