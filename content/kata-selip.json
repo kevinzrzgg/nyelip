@@ -8,23 +8,35 @@
     {
       "id": "lookup",
       "title": "Look it up yourself",
-      "body": "The box below is preset with the word selip — the example is editable, so clear it and type anything you like. The meaning, examples and English renderings appear straight beneath the box: free, no account, everything runs in your browser. The same tool, without the preset, lives on the [home page](/#tool). This page gathers what it shows for selip:",
+      "body": "The box below is preset with the word selip — the example is editable, so clear it and type anything you like. The meaning, examples and English renderings appear straight beneath the box: free, no account, everything runs in your browser. The same tool, without the preset, lives on the [home page](/#tool). This page gathers what it shows for selip, plus how to check the output and what to do when it surprises you:",
       "items": [
         {
           "title": "selip",
           "body": "Kata dasar — the root form · listed in the KBBI · the two senses, examples and English renderings follow below."
+        },
+        {
+          "title": "The walkthrough: type it, run it, check it",
+          "body": "Leave the preset selip in place and press the lookup button. The result block under the box shows three things: the kata dasar label, the dictionary senses with their link to the official entry, and example sentences with English renderings. To verify the output, do two checks against this page: the sense count in the result should match the [KBBI section](#kbbi) above, and each example under the box should also appear in the [contoh section](#contoh) with its English line beside it. Nothing is hidden behind a sign-in — the whole check takes seconds."
+        },
+        {
+          "title": "What the tool cannot do",
+          "body": "Three limits are worth knowing before you trust the output. It works on single words, not phrases: typing selip dalam buku returns nothing, because the tool has no entry with that string. It draws on the entries this site has verified, so nyelip comes back labelled as an unlisted casual form rather than a dictionary sense. And its English lines are renderings, not a bilingual dictionary — they match a register, they do not translate every nuance."
+        },
+        {
+          "title": "Troubleshooting a strange result",
+          "body": "If the box returns nothing, strip the prefix first: menyelipkan and terselip have their own pages, and the root selip is what the tool's own entry holds. If the result looks thin compared with this page, that is expected — the tool compresses each entry into its essentials, and the sections below carry the detail. If the button seems dead, scroll up: on small screens the result block lands under the box, and the page jumps there for you. Still stuck? The [about page](/tentang/) lists how entries are built and where to write to us."
         }
       ]
     },
     {
       "id": "arti",
       "title": "What does selip mean?",
-      "body": "Selip is the kata dasar — the root — of the word family this site is named for. In bahasa Indonesia, kata selip is the base the built forms grow from: nyelip in casual talk, menyelip as the standard verb, menyelipkan when someone slips a thing in, terselip when a thing sits slipped somewhere. You rarely meet selip on its own in a chat or a caption; you meet its built forms. That is why its dictionary senses matter: whatever a built form means, it traces back to one of the two senses below."
+      "body": "Selip is the kata dasar — the root — of the word family this site is named for. In bahasa Indonesia, kata selip is the base the built forms grow from: nyelip in casual talk, menyelip as the standard verb, menyelipkan when someone slips a thing in, terselip when a thing sits slipped somewhere. You rarely meet selip on its own in a chat or a caption; you meet its built forms. That is why its dictionary senses matter: whatever a built form means, it traces back to one of the two senses below. A learner who reads selip in a dictionary page is usually looking for exactly that: the sense the rest of the family inherits. The syllable count is short — two syllables, se-lip — and the root carries no tense and no actor of its own; the built forms supply both. When you meet the bare root in a sentence, it nearly always works as a name for a thing, as the sentence patterns further down show."
     },
     {
       "id": "kbbi",
       "title": "Selip dalam KBBI: dua arti",
-      "body": "Kamus Besar Bahasa Indonesia, the official dictionary of Indonesian, lists selip with two senses — our wording, not a copy; the [about page](/tentang/) explains how every entry here is checked against the dictionary site directly. Wikikamus, by contrast, only labels the part of speech and carries its own verification tag, with no examples and no English — which is part of why this page exists.",
+      "body": "Kamus Besar Bahasa Indonesia, the official dictionary of Indonesian, lists selip with two senses — our wording, not a copy; the [about page](/tentang/) explains how every entry here is checked against the dictionary site directly. Wikikamus, by contrast, only labels the part of speech and carries its own verification tag, with no examples and no English — which is part of why this page exists. These two items are the only place on this page that states the senses; every other section points back here.",
       "items": [
         {
           "title": "Sense 1 — the thing slipped in",
@@ -39,26 +51,84 @@
     {
       "id": "selip-vs-nyelip-menyelip",
       "title": "Selip vs nyelip vs menyelip",
-      "body": "One root, three registers — and the difference decides where you can use each one.",
+      "body": "One root, three registers — and the difference decides where you can use each one. The contrast below is about register and grammar role, not about meaning: all three stay inside the sense the KBBI section above sets out.",
       "items": [
         {
           "title": "selip",
-          "body": "The base form: the dictionary word for what has been slipped in, and the root the rest of the family builds on."
+          "body": "The base form: the dictionary word for what has been slipped in, and the root the rest of the family builds on. Use it when you want the noun — the thing itself — or the term in a grammar discussion."
         },
         {
           "title": "menyelip",
-          "body": "The standard verb: the subject slips in among things or people, or ends up wedged among them. It has its own page at [menyelip](/kata/menyelip/)."
+          "body": "The standard verb: the subject slips in among things or people, or ends up wedged among them. The dictionary entry cross-references it with words like menyelinap and menyusup — quietly easing in — which tells you the picture it paints. It has its own page at [menyelip](/kata/menyelip/)."
         },
         {
           "title": "nyelip",
-          "body": "The casual short form of menyelip — the word you meet in chats and comments, and the one the KBBI does not list. The full story is on the [home page](/)."
+          "body": "The casual short form of menyelip — the word you meet in chats and comments, and the one the KBBI does not list. Losing the syllable is a spoken-language habit, the same shortcut that turns menjelaskan into ngejelasin. The full story is on the [home page](/)."
+        }
+      ]
+    },
+    {
+      "id": "keluarga",
+      "title": "The selip word family, entry by entry",
+      "body": "Every form below is checked against the same dictionary entry — the root's page carries the whole chain as derived forms — so this section is a single table of contents for the family, with each form's dictionary cross-reference in plain words. Pages marked with a link have a full entry page of their own on this site.",
+      "items": [
+        {
+          "title": "selip",
+          "body": "The root, the [KBBI section](#kbbi) of this page. The noun for the thing, and the term in grammar writing."
+        },
+        {
+          "title": "menyelip",
+          "body": "Listed under the root with cross-references to menyelinap and menyusup: the verb for easing yourself or something else in among things. Full page at [menyelip](/kata/menyelip/)."
+        },
+        {
+          "title": "menyelipi",
+          "body": "A rarer verb, cross-referenced with menyisipi: the object is the surface or container that receives the insert — menyelipi buku itu, give the book an insert. No page here yet."
+        },
+        {
+          "title": "menyelipkan",
+          "body": "Cross-referenced with menyisipkan and menyelitkan: someone puts a thing in between others — the dictionary's own illustration is sliding a letter inside a book. Listed in the KBBI with two senses, read directly from its entry; explained on its own page at [menyelipkan](/kata/menyelipkan/)."
+        },
+        {
+          "title": "terselip",
+          "body": "Two glosses sit inside the root's entry on the dictionary site: wedged among other things — money folded inside the cloth — and hidden inside something said or written, the sense a reviewer uses for a warning buried in the small print. Explained in full at [terselip](/kata/terselip/)."
+        },
+        {
+          "title": "selipan",
+          "body": "The noun for the thing that got slipped in. The dictionary's entry for it also covers broadcasting: a selipan iklan is the short slot inside a programme where commercials run. Described on the menyelipkan page, not yet given an entry page of its own here."
+        },
+        {
+          "title": "nyelip",
+          "body": "Not listed — the colloquial clipping the chats use. The [home entry](/) covers what it means and where it fits."
+        }
+      ]
+    },
+    {
+      "id": "pola",
+      "title": "How selip behaves in a sentence",
+      "body": "The root works inside sentences in four regular ways. Each pattern below takes the sense from the KBBI section above; the [contoh section](#contoh) shows them running in full sentences.",
+      "items": [
+        {
+          "title": "As the name of the thing: ada selip …",
+          "body": "The most common pattern: ada plus the root plus a location. It announces that something slipped-in exists somewhere — inside a book, a bag, a folder — and it never takes an object."
+        },
+        {
+          "title": "Named by what it is: selip berupa …",
+          "body": "The word berupa narrows the thing: a note, a map, a coupon, a photo. Read it as selip of the kind that … and you will not miss."
+        },
+        {
+          "title": "Counted or pluralised with a measure word",
+          "body": "Indonesian adds no -s. To count the things, reach for a measure word or a repeat: sebuah selip, dua lembar, aneka macam. The bare plural, the root written twice with a hyphen, also works in careful writing."
+        },
+        {
+          "title": "As the technical term: disebut selip",
+          "body": "Grammar books introduce the term with disebut selip (so it is called), then keep using the bare root for the rest of the discussion — the way English textbooks keep saying insert after defining it."
         }
       ]
     },
     {
       "id": "contoh",
       "title": "Contoh kalimat: examples in sentences",
-      "body": "Each pair below was written for this page to show use — none is quoted from another text — with an English rendering beside each line, in the same format as the other entry pages on this site. The first two show sense 1 from the KBBI section above; the third shows sense 2.",
+      "body": "Each pair below was written for this page to show use — none is quoted from another text — with an English rendering beside each line, in the same format as the other entry pages on this site. The first four show sense 1 from the KBBI section above; the last shows sense 2.",
       "items": [
         {
           "title": "Ada selip kertas di antara halaman buku itu.",
@@ -69,19 +139,46 @@
           "body": "Written here · English: \"Each chapter of the book carries an insert: the translator's note.\""
         },
         {
+          "title": "Ibu menemukan selip berisi foto keluarga di dalam album lama itu.",
+          "body": "Written here · English: \"Mother found an insert with a family photo inside that old album.\""
+        },
+        {
+          "title": "Kupon diskon itu cuma selip kecil di pojok koran kemarin.",
+          "body": "Written here · English: \"That discount coupon was just a small insert in the corner of yesterday's paper.\""
+        },
+        {
           "title": "Menurut buku tata bahasa itu, bunyi tambahan di tengah kata disebut selip.",
           "body": "Written here · English: \"According to that grammar book, a sound added in the middle of a word is called an insert.\""
         }
       ]
     },
     {
+      "id": "register",
+      "title": "Where you actually meet selip",
+      "body": "Because the built forms carry the everyday work, the bare root shows up in three kinds of writing more than anywhere else. Knowing the venues tells you which sense you are reading before you finish the sentence.",
+      "items": [
+        {
+          "title": "Grammar and linguistics notes",
+          "body": "Sense 2 lives here. Textbooks use selip for a sound or element planted inside a word — the way the infix -em- sits inside getar to make gemetar. Meeting the root in this corner almost always means the grammar sense, never the everyday one."
+        },
+        {
+          "title": "Publishing and broadcasting talk",
+          "body": "Printers, editors and producers use the family's nouns for material placed inside something larger: the slip in a book, the selipan iklan slot inside a programme. The discussion is about placement, so sense 1 is the one at work."
+        },
+        {
+          "title": "Dictionaries and learner materials",
+          "body": "Entry pages list the root to anchor the family. If you arrived from one, the root's two senses are exactly what the [KBBI section](#kbbi) above sets out — and the walkthrough under the tool at the top shows the same facts from the tool's side."
+        }
+      ]
+    },
+    {
       "id": "english",
       "title": "Selip in English",
-      "body": "As on the home page, pick the line that matches your sentence. Both renderings are ours, written for this page after reading the [KBBI entry](https://kbbi.kemdikbud.go.id/Entri/selip) — plain renderings, not quotations from an English dictionary.",
+      "body": "As on the home page, pick the line that matches your sentence. Both renderings are ours, written for this page after reading the [KBBI entry](https://kbbi.kemdikbud.go.id/Entri/selip) — plain renderings, not quotations from an English dictionary. Each line is matched to one of the senses; their wording stays in the [KBBI section](#kbbi) above.",
       "items": [
         {
           "title": "an insert — something slipped in",
-          "body": "Our rendering · matches sense 1: the word names a thing tucked between other things."
+          "body": "Our rendering · matches sense 1: use it for the paper, the coupon, the translator's note."
         },
         {
           "title": "an insert (grammar) — a sound or word slipped inside a larger form",
@@ -90,9 +187,32 @@
       ]
     },
     {
+      "id": "salah",
+      "title": "Mistakes to avoid with selip",
+      "body": "These are the slips we see most from learners of the family. None of them is about spelling; all of them are about which form does which job.",
+      "items": [
+        {
+          "title": "Using the root where a verb is needed",
+          "body": "Selip names a thing; it does not perform an action. Dia selip di antara kursi is not a sentence — write dia menyelip for someone easing in, or terselip for a thing already wedged there."
+        },
+        {
+          "title": "Writing nyelip in formal text",
+          "body": "The clipped form belongs to chats and captions. In an essay, a report or a formal email, reach for menyelip or terselip — the forms the dictionary lists."
+        },
+        {
+          "title": "Reading the grammar sense into everyday sentences",
+          "body": "Selip in a sentence about paper or coupons is sense 1, the everyday thing. The linguistics reading only fits when the sentence is talking about word structure — the disebut selip pattern above."
+        },
+        {
+          "title": "Assuming selip and terselip swap places",
+          "body": "The root is the noun for the insert itself; terselip reports where something ended up. Kulit kacang terselip di celah sofa — the shell is stuck there; the thing you would call a selip is a different object entirely, like the nut's wrapper."
+        }
+      ]
+    },
+    {
       "id": "lookup-next",
       "title": "Look up your next word",
-      "body": "The lookup tool sits at the top of this page, preset with selip and ready for whatever you type next. The rest of the selip family published so far: [menyelip](/kata/menyelip/), [menyelipkan](/kata/menyelipkan/) and [terselip](/kata/terselip/)."
+      "body": "The lookup tool sits at the top of this page, preset with selip and ready for whatever you type next — the walkthrough under it shows the exact steps and how to check its output. The rest of the selip family published so far: [menyelip](/kata/menyelip/), [menyelipkan](/kata/menyelipkan/) and [terselip](/kata/terselip/)."
     }
   ],
   "faq": [
@@ -107,6 +227,18 @@
     {
       "question": "Bagaimana bahasa Inggrisnya selip?",
       "answer": "For a thing slipped in between others, \"an insert\"; for the grammar term, \"an insert\" as well — a sound or word inside a larger form. The [English section](#english) above matches each line to its sense and names its source."
+    },
+    {
+      "question": "Apakah selipan artinya sama dengan selip?",
+      "answer": "Close but not identical: selipan is the noun for whatever got slipped in, and the dictionary also uses it for the broadcasting slot where commercials run — the [word-family section](#keluarga) above lists both forms with their dictionary cross-references."
+    },
+    {
+      "question": "Kalau mau menyuruh orang menyelipkan sesuatu, pakai kata mana?",
+      "answer": "Use the command form of menyelipkan — selipkan catatan itu di buku — because the root alone cannot take that job. The [mistakes section](#salah) above explains why the bare root never carries an action."
+    },
+    {
+      "question": "Apakah selip dipakai untuk nomor dan urutan, misalnya dalam daftar?",
+      "answer": "Not by itself. The natural pattern reaches for a measure word or the built forms — dua lembar selip for two sheets, or menyelipkan namanya ke dalam daftar for a name worked into a list. The [sentence-pattern section](#pola) above shows the counting patterns."
     }
   ]
 }
