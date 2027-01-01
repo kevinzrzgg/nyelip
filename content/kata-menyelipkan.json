@@ -91,7 +91,7 @@
     {
       "id": "lookup-next",
       "title": "Look up your next word",
-      "body": "The lookup tool on the [home page](/#tool) works for any word, not only this one — [look up](/#tool) your next word there. The rest of the selip family published so far: [selip](/#word-family), [menyelip](/#word-family), [terselip](/#word-family) and [selipan](/#word-family)."
+      "body": "The lookup tool on the [home page](/#tool) works for any word, not only this one — [look up](/#tool) your next word there. The rest of the selip family published so far: [selip](/#word-family), [menyelip](/#word-family), [terselip](/#word-family) and [selipan](/kata/selipan/)."
     }
   ],
   "schema": {
@@ -112,7 +112,7 @@
     },
     {
       "question": "What is selipan?",
-      "answer": "The noun for the thing that got slipped in, or the slip itself — its own entry is at [selipan](/#word-family)."
+      "answer": "The noun for the thing that got slipped in, or the slip itself — its own entry is at [selipan](/kata/selipan/)."
     }
   ]
 }

@@ -14,6 +14,7 @@ import MenyelipkanPage from "./MenyelipkanPage";
 import TerselipPage from "./TerselipPage";
 import SelipPage from "./SelipPage";
 import MenyelipPage from "./MenyelipPage";
+import SelipanPage from "./SelipanPage";
 import NyelipDiGigiPage from "./NyelipDiGigiPage";
 
 // AUTO-COMPOSED by the per-route native authoring pass — entries are
@@ -35,6 +36,7 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/kata/terselip/": TerselipPage,
   "/kata/selip/": SelipPage,
   "/kata/menyelip/": MenyelipPage,
+  "/kata/selipan/": SelipanPage,
   "/nyelip-di-gigi/": NyelipDiGigiPage,
   "/privacy/": PrivacyPage,
   "/terms/": TermsPage,
