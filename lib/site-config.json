@@ -217,6 +217,17 @@
       "navLabel": "selip",
       "lastModified": "2026-12-28",
       "canonical": "/kata/selip/"
+    },
+    {
+      "path": "/kata/selipan/",
+      "contentKey": "kata-selipan",
+      "role": "tool_adjacent",
+      "title": "Arti Selipan: Contoh Kalimat dan Bahasa Inggrisnya",
+      "description": "Selipan artinya sesuatu yang diselipkan, bentuk kata dasar selip + -an. Contoh kalimat, bahasa Inggrisnya, dan sumbernya dari Wikikamus yang mengutip KBBI.",
+      "index": true,
+      "navLabel": "selipan",
+      "lastModified": "2027-01-01",
+      "canonical": "/kata/selipan/"
     }
   ],
   "nav": [
@@ -231,6 +242,10 @@
     {
       "label": "menyelipkan",
       "href": "/kata/menyelipkan/"
+    },
+    {
+      "label": "selipan",
+      "href": "/kata/selipan/"
     },
     {
       "label": "Menyelip",
@@ -767,6 +782,10 @@
         {
           "label": "Menyelip",
           "href": "/kata/menyelip/"
+        },
+        {
+          "label": "Selipan",
+          "href": "/kata/selipan/"
         }
       ]
     },
