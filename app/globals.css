@@ -99,6 +99,10 @@ button.ss-primary:disabled, button.ss-primary[aria-disabled="true"] { filter: sa
 .result { display: none; margin-top: 20px; position: relative; padding: 18px 20px 16px 24px; background: #183746; border-radius: 12px; overflow: hidden; }
 .result.hit, .result.near { display: block; animation: arrive .35s ease-out both; }
 @keyframes arrive { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+/* Arrival cue: a mint sweep across the card's accent edge, replayed on every
+   lookup, so the visitor sees the answer has just been generated. */
+.result.hit::before, .result.near::before { animation: sweep .55s ease-out both .05s; }
+@keyframes sweep { from { width: 100%; opacity: .5; } to { width: 6px; opacity: 1; } }
 .result::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 6px; background: var(--accent); }
 .result h3 { margin: 0 0 6px; font-size: 30px; }
 .result h3 mark { background: var(--accent); color: var(--on-accent); padding: 0 8px; border-radius: 6px; }
@@ -107,7 +111,7 @@ button.ss-primary:disabled, button.ss-primary[aria-disabled="true"] { filter: sa
 .result .en { color: var(--accent); font-weight: 700; }
 .result .src { color: var(--muted); font-size: 15px; }
 .result a { color: var(--accent); }
-@media (prefers-reduced-motion: reduce) { .result.hit, .result.near { animation: none; } * { transition: none !important; } }
+@media (prefers-reduced-motion: reduce) { .result.hit, .result.near { animation: none; } .result.hit::before, .result.near::before { animation: none; } * { transition: none !important; } }
 
 /* A page's supporting picture: kept modest inside the reading flow, its caption in the site's muted text. */
 .ny-note-figure { margin: 24px 0; max-inline-size: 340px; }
