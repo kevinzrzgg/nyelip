@@ -9,8 +9,8 @@
     {
       "path": "/",
       "contentKey": "home",
-      "title": "Nyelip Artinya: Arti, Contoh Kalimat, dan Bahasa Inggrisnya",
-      "description": "Arti kata nyelip dalam bahasa Indonesia, contoh kalimat, kata dasarnya, dan bahasa Inggrisnya, lengkap dengan sumbernya.",
+      "title": "Nyelip Artinya: Makna, Contoh Kalimat, dan Bahasa Inggrisnya",
+      "description": "Nyelip artinya bentuk santai dari menyelip: masuk atau terselip di celah sempit. Baca jawaban lengkapnya dengan contoh kalimat dan bahasa Inggrisnya, lalu cari kata lain lewat kotak pencarian kata di halaman ini.",
       "index": true,
       "canonical": "/",
       "navLabel": "Nyelip",
@@ -42,7 +42,7 @@
       ],
       "copyContractRef": "copy:f56594ff7f5c764ba02b8188719043a726e89e21fd84491f9db7b39d7672435a",
       "verdict": "not_applicable",
-      "lastModified": "2026-12-24"
+      "lastModified": "2027-01-02"
     },
     {
       "path": "/contact/",
